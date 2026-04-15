@@ -1,0 +1,37 @@
+======================================================================
+CONTEXTUAL vs TOKEN EMBEDDINGS COMPARISON
+======================================================================
+
+Key distances -- Token vs Contextual:
+  Pair                                             Token  Context    Delta
+  ------------------------------------------------------------------------
+  (a) mixtio <-> consecratio                 0.7304   0.3253  -0.4052
+  (b) mixtio <-> forma substantialis         0.7917   0.3609  -0.4308
+  (c) consecratio <-> sacramentum                 0.8029   0.3717  -0.4312
+  (d) anima sensitiva <-> anima vegetativa            0.4527   0.2213  -0.2314
+  (e) anima sensitiva <-> sensus                      0.7476   0.2655  -0.4822
+
+Group-level distances -- Token vs Contextual:
+  Metric                                 Token  Context    Delta
+  --------------------------------------------------------------
+  Intra A                              0.8801   0.3904  -0.4897
+  Intra B                              0.8454   0.3195  -0.5259
+  Intra C                              0.7366   0.2990  -0.4376
+  Intra D                              0.8746   0.3470  -0.5276
+  Inter A <-> B                        0.9199   0.3987  -0.5213
+  Inter A <-> D (ctrl)                 0.9779   0.4160  -0.5618
+
+--- HYPOTHESIS TESTS (Contextual Embeddings) ---
+
+  H1: mixtio closer to consecratio than to group D?
+      mixtio <-> consecratio:       0.3253
+      mixtio <-> avg(group D):      0.4240
+      Result: CONFIRMED
+
+  H2: anima sensitiva closer to anima vegetativa than to sensus?
+      anima sensitiva <-> anima vegetativa:  0.2213
+      anima sensitiva <-> sensus:            0.2655
+      Result: CONFIRMED (gradient preserved)
+
+Geometry preservation summary:
+  Pairs with <50% relative change: 0/5

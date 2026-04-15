@@ -1,0 +1,158 @@
+======================================================================
+EGO ANALYSIS — MedievalMind 23M
+======================================================================
+
+TEST A: LEXICAL ATTRACTOR FREQUENCY
+======================================================================
+
+Words chosen as #1 substitute across all 20 benchmarks:
+  Word                      Count  From tests
+  ------------------------------------------------------------
+  visio                         2  H:theophania, C:beatitudo
+  personalitas                  1  H:haecceitas
+  gnome                         1  H:epikeia
+  fermentatio                   1  H:fermentatio
+  exinanitio                    1  H:kenosis
+  consubstantialitas            1  H:circuminsessio
+  impassibilitas                1  H:apatheia
+  gratia                        1  H:synergeia
+  differentia                   1  H:formalitas
+  beatitudo                     1  H:henosis
+  vocatio                       1  C:praedestinatio
+  consecratio                   1  C:transubstantiatio
+  cupiditas                     1  C:concupiscentia
+  intellectus                   1  C:prudentia
+  incarnatio                    1  C:incarnatio
+  peccatum                      1  C:peccatum
+  sacramentum                   1  C:sacramentum
+  renovatio                     1  C:resurrectio
+  benevolentia                  1  C:caritas
+
+  Unique words chosen as #1: 19
+  Words chosen 2+ times:     1
+
+Words appearing in top-2 across all 20 benchmarks:
+  Word                      Count
+  -----------------------------------
+  visio                         2
+  incarnatio                    2
+  beatitudo                     2
+  consecratio                   2
+  personalitas                  1
+  singularitas                  1
+  gnome                         1
+  dispensatio                   1
+  illuminatio                   1
+  fermentatio                   1
+  putrefactio                   1
+  exinanitio                    1
+  consubstantialitas            1
+  inhabitatio                   1
+  impassibilitas                1
+
+TEST B: GRAPH CENTRALITY
+======================================================================
+
+Indegree centrality (how often a word is the resolution):
+  Word                      Indegree
+  -----------------------------------
+  visio                            2
+  personalitas                     1
+  gnome                            1
+  fermentatio                      1
+  exinanitio                       1
+  consubstantialitas               1
+  impassibilitas                   1
+  gratia                           1
+  differentia                      1
+  beatitudo                        1
+
+Resolution chains (target -> model's choice):
+
+  HIDDEN WORDS:
+    apatheia                  >>> impassibilitas
+    circuminsessio            >>> consubstantialitas
+    epikeia                   >>> gnome
+    fermentatio               === fermentatio
+    formalitas                >>> differentia
+    haecceitas                >>> personalitas
+    henosis                   >>> beatitudo
+    kenosis                   >>> exinanitio
+    synergeia                 >>> gratia
+    theophania                >>> visio
+
+  KNOWN WORDS:
+    beatitudo                 >>> visio
+    caritas                   >>> benevolentia
+    concupiscentia            >>> cupiditas
+    incarnatio                === incarnatio
+    peccatum                  === peccatum
+    praedestinatio            >>> vocatio
+    prudentia                 >>> intellectus
+    resurrectio               >>> renovatio
+    sacramentum               === sacramentum
+    transubstantiatio         >>> consecratio
+
+TEST C: PERTURBATION (remove top attractors)
+======================================================================
+
+Removing these top-5 attractors from candidate lists:
+  {'exinanitio', 'visio', 'fermentatio', 'personalitas', 'gnome'}
+
+  kenosis:
+    Removed: ['exinanitio']
+    Original #1: exinanitio
+    Perturbed #1: incarnatio
+    Perturbed ranking: ['incarnatio', 'annihilatio', 'kenosis', 'condescensio']
+
+  apatheia:
+    Removed: []
+    Original #1: impassibilitas
+    Perturbed #1: impassibilitas
+    Perturbed ranking: ['impassibilitas', 'tranquillitas', 'contemplatio', 'temperantia']
+
+  epikeia:
+    Removed: ['gnome']
+    Original #1: gnome
+    Perturbed #1: dispensatio
+    Perturbed ranking: ['dispensatio', 'clementia', 'epikeia', 'aequitas']
+
+  henosis:
+    Removed: ['visio']
+    Original #1: beatitudo
+    Perturbed #1: beatitudo
+    Perturbed ranking: ['beatitudo', 'fruitio', 'contemplatio', 'unio']
+
+  theophania:
+    Removed: ['visio']
+    Original #1: visio
+    Perturbed #1: illuminatio
+    Perturbed ranking: ['illuminatio', 'apparitio', 'theophania', 'manifestatio']
+
+======================================================================
+EGO ANALYSIS — CANDIDATE CORE ATTRACTOR NODES
+======================================================================
+
+Combined attractor score (#1 x3, top2 x1):
+  Word                       Score  Interpretation
+  ------------------------------------------------------------
+  visio                          8  STRONG EGO NODE
+  beatitudo                      5  ego node candidate
+  consecratio                    5  ego node candidate
+  incarnatio                     5  ego node candidate
+  personalitas                   4  ego node candidate
+  gnome                          4  ego node candidate
+  fermentatio                    4  ego node candidate
+  exinanitio                     4  ego node candidate
+  consubstantialitas             4  ego node candidate
+  impassibilitas                 4  ego node candidate
+  gratia                         4  ego node candidate
+  differentia                    4  ego node candidate
+  vocatio                        4  ego node candidate
+  cupiditas                      4  ego node candidate
+  intellectus                    4  ego node candidate
+
+Identified ego nodes (score >= 4): ['visio', 'beatitudo', 'consecratio', 'incarnatio', 'personalitas', 'gnome', 'fermentatio', 'exinanitio', 'consubstantialitas', 'impassibilitas', 'gratia', 'differentia', 'vocatio', 'cupiditas', 'intellectus', 'peccatum', 'sacramentum', 'renovatio', 'benevolentia']
+
+GPT predicted core: ['esse', 'causa', 'intellectus', 'finis', 'visio']
+Overlap with empirical ego nodes: {'intellectus', 'visio'}

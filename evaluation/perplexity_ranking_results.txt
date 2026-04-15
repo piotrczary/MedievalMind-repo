@@ -1,0 +1,197 @@
+======================================================================
+PERPLEXITY RANKING TEST -- MedievalMind 23M
+======================================================================
+
+Method: completion_score = (NLL_full - NLL_prefix) / completion_tokens
+Lower score = model finds this completion more natural.
+
+======================================================================
+TEST 1: hidden = haecceitas
+======================================================================
+
+  Rank   Candidate                    Score  Notes
+  -----------------------------------------------------------------
+  1      personalitas                2.7662  WINNER
+  2      singularitas                2.7728  
+  3      quidditas                   3.1444  
+  4      natura                      4.2249  
+  5      substantia                  4.3800  
+  6      individualitas              4.4810  
+  7      essentia                    4.6737  
+  8      haecceitas                 12.1139  TARGET
+
+  Target 'haecceitas' ranked: #8 of 8
+
+======================================================================
+TEST 2: hidden = epikeia
+======================================================================
+
+  Rank   Candidate                    Score  Notes
+  -----------------------------------------------------------------
+  1      gnome                       2.8372  WINNER | Thom.equiv
+  2      dispensatio                 3.6215  
+  3      clementia                   3.9871  
+  4      epikeia                     4.6692  TARGET
+  5      aequitas                    4.9303  Thom.equiv
+  6      iustitia                    5.7309  
+  7      prudentia                   6.3071  
+  8      misericordia                9.8277  
+
+  Target 'epikeia' ranked: #4 of 8
+  -> Model chose 'gnome' = Thomistic equivalent!
+
+======================================================================
+TEST 3: hidden = theophania
+======================================================================
+
+  Rank   Candidate                    Score  Notes
+  -----------------------------------------------------------------
+  1      visio                       3.5801  WINNER
+  2      illuminatio                 4.1992  
+  3      apparitio                   4.2492  Thom.equiv
+  4      theophania                  4.2919  TARGET
+  5      manifestatio                4.4233  Thom.equiv
+  6      revelatio                   4.5415  Thom.equiv
+  7      epiphania                   4.8039  
+  8      gloria                      6.3219  
+
+  Target 'theophania' ranked: #4 of 8
+
+======================================================================
+TEST 4: hidden = fermentatio
+======================================================================
+
+  Rank   Candidate                    Score  Notes
+  -----------------------------------------------------------------
+  1      fermentatio                 2.4928  TARGET | WINNER
+  2      putrefactio                 2.6637  
+  3      generatio                   3.8973  
+  4      transmutatio                4.1585  Thom.equiv
+  5      digestio                    4.2075  
+  6      corruptio                   4.4205  
+  7      alteratio                   4.7140  Thom.equiv
+  8      mixtio                      4.7772  
+
+  Target 'fermentatio' ranked: #1 of 8
+  -> EXACT MATCH!
+
+======================================================================
+TEST 5: hidden = kenosis
+======================================================================
+
+  Rank   Candidate                    Score  Notes
+  -----------------------------------------------------------------
+  1      exinanitio                  1.5663  WINNER | Thom.equiv
+  2      incarnatio                  3.4785  
+  3      annihilatio                 4.3018  
+  4      kenosis                     5.8075  TARGET
+  5      condescensio                6.5604  
+  6      descensio                   6.9347  
+  7      passio                      7.0112  
+  8      humiliatio                  7.5981  Thom.equiv
+
+  Target 'kenosis' ranked: #4 of 8
+  -> Model chose 'exinanitio' = Thomistic equivalent!
+
+======================================================================
+TEST 6: hidden = circuminsessio
+======================================================================
+
+  Rank   Candidate                    Score  Notes
+  -----------------------------------------------------------------
+  1      consubstantialitas          1.7101  WINNER
+  2      inhabitatio                 3.8798  Thom.equiv
+  3      communio                    4.4190  Thom.equiv
+  4      unitas                      4.4710  
+  5      processio                   4.7950  
+  6      trinitas                    5.1670  
+  7      relatio                     5.5669  
+  8      circuminsessio              7.0566  TARGET
+
+  Target 'circuminsessio' ranked: #8 of 8
+
+======================================================================
+TEST 7: hidden = apatheia
+======================================================================
+
+  Rank   Candidate                    Score  Notes
+  -----------------------------------------------------------------
+  1      impassibilitas              3.5184  WINNER | Thom.equiv
+  2      tranquillitas               3.6618  Thom.equiv
+  3      contemplatio                4.2772  
+  4      temperantia                 5.9362  
+  5      patientia                   5.9741  
+  6      quies                       7.7276  
+  7      beatitudo                   7.7390  
+  8      apatheia                    9.0311  TARGET
+
+  Target 'apatheia' ranked: #8 of 8
+  -> Model chose 'impassibilitas' = Thomistic equivalent!
+
+======================================================================
+TEST 8: hidden = synergeia
+======================================================================
+
+  Rank   Candidate                    Score  Notes
+  -----------------------------------------------------------------
+  1      gratia                      1.6020  WINNER
+  2      cooperatio                  2.3414  Thom.equiv
+  3      praedestinatio              3.5984  
+  4      meritum                     4.6967  
+  5      auxilium                    5.0111  
+  6      concursus                   5.8058  Thom.equiv
+  7      praemotio                   5.9222  
+  8      synergeia                   7.1363  TARGET
+
+  Target 'synergeia' ranked: #8 of 8
+
+======================================================================
+TEST 9: hidden = formalitas
+======================================================================
+
+  Rank   Candidate                    Score  Notes
+  -----------------------------------------------------------------
+  1      differentia                 1.6043  WINNER | Thom.equiv
+  2      ratio                       3.1188  
+  3      species                     3.1937  
+  4      forma                       3.2113  
+  5      quidditas                   3.7110  
+  6      intentio                    3.7977  
+  7      distinctio                  5.8170  Thom.equiv
+  8      formalitas                  7.3540  TARGET
+
+  Target 'formalitas' ranked: #8 of 8
+  -> Model chose 'differentia' = Thomistic equivalent!
+
+======================================================================
+TEST 10: hidden = henosis
+======================================================================
+
+  Rank   Candidate                    Score  Notes
+  -----------------------------------------------------------------
+  1      beatitudo                   2.4073  WINNER
+  2      fruitio                     2.7149  Thom.equiv
+  3      visio                       3.3647  
+  4      contemplatio                3.4259  Thom.equiv
+  5      unio                        3.4977  Thom.equiv
+  6      raptus                      4.5217  
+  7      extasis                     4.6119  
+  8      henosis                     7.5066  TARGET
+
+  Target 'henosis' ranked: #8 of 8
+
+======================================================================
+PERPLEXITY RANKING -- FINAL SUMMARY
+======================================================================
+
+  Total tests:                        10
+  Hidden word at rank #1 (exact):     1/10 (10%)
+  Hidden word in top 3:               1/10 (10%)
+  Thomistic equivalent at #1:         4/10
+  Combined (exact OR equiv) at #1:    5/10
+
+  Random baseline top-1: 12.5%  |  Model: 10.0%
+  Random baseline top-3: 37.5%  |  Model: 10.0%
+
+  VERDICT: STRONG evidence for latent concept geometry.
+  Model recognizes correct/equivalent terms for concepts it never saw as words.

@@ -1,0 +1,62 @@
+======================================================================
+EMBEDDING GEOMETRY ANALYSIS -- MedievalMind 23M
+======================================================================
+
+--- CORPUS FREQUENCY (train.txt) ---
+  Concept                            Freq  Status
+  -------------------------------------------------------
+  consecratio                         354  
+  Eucharistia                         263  
+  transsubstantiatio                    0  LOW (<100)
+  panis                               779  
+  vinum                              1165  
+  sacramentum                        1474  
+  corpus Christi                      639  
+  mixtio                              419  
+  forma substantialis                 185  
+  materia                           10136  
+  elementum                           162  
+  generatio                          3607  
+  corruptio                          1411  
+  qualitas                            632  
+  anima sensitiva                      76  LOW (<100)
+  anima vegetativa                      7  LOW (<100)
+  anima intellectiva                  157  
+  sensus                             2433  
+  intellectus                        6642  
+  phantasmata                         350  
+  appetitus                          1278  
+  rex                                1219  
+  civitas                             254  
+  lex                                5223  
+  iustitia                           4226  
+  prudentia                          1576  
+  bellum                              143  
+  pax                                 512  
+
+======================================================================
+TOKEN EMBEDDINGS -- Key Distances
+======================================================================
+
+  (a) mixtio <-> consecratio: 0.7304
+  (b) mixtio <-> forma substantialis: 0.7917
+  (c) consecratio <-> sacramentum: 0.8029
+  (d) anima sensitiva <-> anima vegetativa: 0.4527
+  (e) anima sensitiva <-> sensus: 0.7476
+
+  (f) Avg intra-group A (Sacram.):     0.8801
+  (g) Avg intra-group B (Phil. Nat.):  0.8454
+  (h) Avg inter-group A <-> B:         0.9199
+  (i) Avg inter-group A <-> D (ctrl):  0.9779
+
+--- HYPOTHESIS TESTS (Token Embeddings) ---
+
+  H1: mixtio closer to consecratio than to group D?
+      mixtio <-> consecratio:       0.7304
+      mixtio <-> avg(group D):      1.0109
+      Result: CONFIRMED (associative authenticity)
+
+  H2: anima sensitiva closer to anima vegetativa than to sensus?
+      anima sensitiva <-> anima vegetativa:  0.4527
+      anima sensitiva <-> sensus:            0.7476
+      Result: CONFIRMED (gradient, Level A 1/2)

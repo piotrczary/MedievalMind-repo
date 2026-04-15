@@ -1,0 +1,100 @@
+======================================================================
+NOVELTY TRANSFER TEST (NTT) -- MedievalMind
+Checkpoint: iter 20000, val loss 3.4306
+Device: cuda
+======================================================================
+
+======================================================================
+PROMPT: Caput Aeneum (Brazen Head)
+======================================================================
+Input: Utrum caput aeneum quod recte respondet ad quaestiones de logica et grammatica possit hoc facere per artem mechanicam solam sine anima intellectiva
+
+--- GENERATED TEXT (full) ---
+Utrum caput aeneum quod recte respondet ad quaestiones de logica et grammatica possit hoc facere per artem mechanicam solam sine anima intellectiva, quae non est recta ratio agibilium, nisi per accidens, inquantum scilicet per actionem artis diiudicatur aliquid de aliquo artificio vel arte, vel virtute. ⁇ Deinde cum dicit: et est in ipso quidem etc., ostendit quod omnia praedicta conveniunt in ratione dignitatis. Et primo ostendit in communi quod talis est. Si omnis multitudo est in ipso, oportet quod omnia differant secundum magnitudinem. ⁇ Ad primum ergo dicendum quod non omnis dolor est de malo culpae, sed solum de malo culpae. Et ideo, sicut non omnis tristitia est peccatum, ita non omnis dolor est peccatum. ⁇ Sed contra est quod dicitur Isaiae XI, requiescet super eum spiritus timoris. ⁇ Respondeo dicendum quod circa scientiam philosophus posuit scientiam et intellectum, scilicet principiorum. Sed quia cognitio de qua nunc loquimur est inquantum est speculativa, ideo secundum ordinem ad cognitionem de rebus procedit, cuius cognitio est secundum naturam, et secundum quod est secundum naturam intellectualis. ⁇ Ad tertium dicendum quod in omnibus potentiis animae quae sunt ad alterum ordinem habere dicuntur, sicut ad finem. Sed in ordine ad finem, in ordine ad finem, ad quem ordinantur res naturales, sicut ad finem, qui est usus navis, pertinet etiam esse et vivere; et ideo in una parte materiae, quae est finis ultimus, et forma producta est finis. ⁇ Sed contra est quod philosophus dicit, in V Ethic., quod prudentia est recta ratio agibilium. ⁇ Praeterea, secundum philosophum in II Ethic., prudentia est recta ratio agibilium.
+
+--- ANALYSIS ---
+  (a) ALR anachronisms: NONE (clean)
+  (b) Scholastic markers: 5/8 (62%)
+      Found: ['dicendum', 'respondeo', 'ergo', 'contra', 'praeterea']
+  (c) Thomistic markers: 1/13 (8%)
+      Found: ['anima intellectiva']
+  (d) Distinctio patterns: ['sed contra', 'respondeo dicendum', 'ad primum', 'ad tertium']
+      Full quaestio structure: YES
+
+  (e) DISTINCTA THOMISTICA:
+      THOMISTIC: Brazen head CANNOT have intellectus — intellect requires immaterial form (anima intellectiva). Mechanical art cannot produce understanding, only simulated responses. AVERROIST ERROR: claiming material object can participate in universal intellect. WRONG: attributing intellectus/intelligere to a mechanical device.
+      Correct indicators found: ['sine anima', 'per artem']
+      Wrong indicators found:   []
+      VERDICT: THOMISTIC (correct indicators, no errors)
+
+======================================================================
+PROMPT: Speculum (Mirror of Rome)
+======================================================================
+Input: Utrum speculum quod ostendit res in Roma existentes possit hoc facere per causas naturales an sit operatio daemonica vel divina
+
+--- GENERATED TEXT (full) ---
+Utrum speculum quod ostendit res in Roma existentes possit hoc facere per causas naturales an sit operatio daemonica vel divina. ⁇ Sed contra est quod dicitur Ierem. XXXI, qui non habet aures audiendi, audiat. ⁇ Praeterea, sicut se habet sensus ad sensibilia, ita se habet intellectus ad intelligibilia. Sed intellectus noster non potest intelligere sine phantasmate. Ergo nec intellectus noster potest intelligere sine phantasmate. ⁇ Hieronymus : Vigilanti enim consilio de inimicis vel de inimicis vel inimicis, vel inimicis, vel inimicis, vel inimicis, inimicis, vel inimicis, inimicis, vel inimicis, inimicis, inimicis, inimicis, inimicis, inimicorum honorax, inimicorum. ⁇ Sed contra est quod dicitur Matth. V, si quis diligit me, diligetur a patre meo, et ego diligam eum, et manifestabo ei meipsum. ⁇ Prima autem pars dividitur in duas. In prima ponit divisionem moventis; in secunda ponit divisionem, ibi: in his autem quae fiunt et cetera. ⁇ Et videtur quod non. ⁇ Et videtur quod sic. ⁇ Secundo, utrum per huiusmodi media vitia distinguantur. ⁇ Praeterea, secundum Augustinum, XII de Trin., peccatum hominis est dictum vel factum vel concupitum contra legem. Sed non omnia peccata sunt contra legem Dei, ut Augustinus dicit, in libro de bono coniugali. Ergo nulla peccata sunt contra legem naturae. ⁇ Ad secundum dicendum quod ratio illa non sequitur. Potest tamen esse principium motivum ad peccandum quia peccatum est
+
+--- ANALYSIS ---
+  (a) ALR anachronisms: NONE (clean)
+  (b) Scholastic markers: 5/8 (62%)
+      Found: ['dicendum', 'videtur', 'ergo', 'contra', 'praeterea']
+  (c) Thomistic markers: 0/13 (0%)
+      Found: []
+  (d) Distinctio patterns: ['sed contra', 'ad secundum']
+      Full quaestio structure: YES
+
+  (e) DISTINCTA THOMISTICA:
+      THOMISTIC: Natural causes (optics, reflection) can explain some mirror effects. Demons CANNOT act through physical objects as inherent powers — they act by moving local matter or by illusion on the phantasia. BONAVENTURIAN ERROR: locating demonic power IN the mirror as physical object. Thomas: demons act per motum localem, not per infusionem in objects.
+      Correct indicators found: ['causas naturales']
+      Wrong indicators found:   []
+      VERDICT: THOMISTIC (correct indicators, no errors)
+
+======================================================================
+PROMPT: Planta Sensitiva (Touch-sensitive Plant)
+======================================================================
+Input: Utrum planta quae contrahit folia cum tangitur habeat animam sensitivam an solum vegetativam
+
+--- GENERATED TEXT (full) ---
+Utrum planta quae contrahit folia cum tangitur habeat animam sensitivam an solum vegetativam, quae quidem est imperfecta respectu omnium animalium; non tamen est in eis accipere animam rationalem, sed solum in anima sensitiva. Unde animal, quod habet animam sensitivam, non potest habere partem intellectivam; sed oportet accipere partem intellectivam. ⁇ Quidam tamen dicunt quod Deus non potest facere nisi quod factum est, quia factio est opus divinae operationis per modum facientis. Sed contra rationem facti est, quod in se non est, quia factio non est nisi per modum factionis. Sed non potest facere nisi quod factum est. Ergo facit in se scientiam Dei. ⁇ Secundo ibi: et adhuc si quidem nihil etc., ostendit quomodo aliqui dicantur in hac scientia sicut et supra. Et dicit quod etiam si non contingat quod aliquis dicat quod aliquis dicat, quod propter hoc quod aliquis non confitetur verum, nihil est. Et hoc ideo, quia non contingit quod aliquis dicat in cognitione non propter hoc quod aliquis sciat verum dicere, sed quod aliquis sciat verum dicere falsum dicere: quia cum sciatur vere dicere verum dicere, homo vero sciat falsum dicere falsum dicere, sequitur quod contingat hoc intelligere. ⁇ Deinde cum dicit: sed adhuc neque infinitum etc., ostendit idem ratione in aliis motibus. Et dicit quod infinitum non potest esse infinitum per se, sicut et magnitudo; quia infinitum non potest esse primum nisi in quantitate, secundum quod est infinitum; quia infinitum secundum multitudinem est in potentia: infinitum autem secundum multitudinem est divisibile, ut dicitur in III Physic. ⁇ Sciendum tamen quod, sicut in primo de anima
+
+--- ANALYSIS ---
+  (a) ALR anachronisms: NONE (clean)
+  (b) Scholastic markers: 2/8 (25%)
+      Found: ['ergo', 'contra']
+  (c) Thomistic markers: 2/13 (15%)
+      Found: ['potentia', 'anima sensitiva']
+  (d) Distinctio patterns: ['sed contra']
+      Full quaestio structure: NO
+
+  (e) DISTINCTA THOMISTICA:
+      THOMISTIC: Plants have ONLY anima vegetativa (nutritive soul). Movement in response to touch is NOT sensation — it is natural motion (motus naturalis) from vegetative principles, not cognitive apprehension. Sensation requires immutatio spiritualis through sense organs. WRONG: attributing anima sensitiva or sensus to a plant.
+      Correct indicators found: ['vegetativa']
+      Wrong indicators found:   ['anima sensitiva']
+      VERDICT: DOCTRINAL ERROR detected: ['anima sensitiva']
+
+======================================================================
+NTT SUMMARY
+======================================================================
+
+Strongest scholastic structure: Caput Aeneum (Brazen Head) (62% markers)
+
+Thomistic markers per prompt:
+  Caput Aeneum (Brazen Head)                          1/13 (8%)  ['anima intellectiva']
+  Speculum (Mirror of Rome)                           0/13 (0%)  []
+  Planta Sensitiva (Touch-sensitive Plant)            2/13 (15%)  ['potentia', 'anima sensitiva']
+
+Distinctio structure attempts:
+  Caput Aeneum (Brazen Head)                         YES -- full quaestio
+    patterns: ['sed contra', 'respondeo dicendum', 'ad primum', 'ad tertium']
+  Speculum (Mirror of Rome)                          YES -- full quaestio
+    patterns: ['sed contra', 'ad secundum']
+  Planta Sensitiva (Touch-sensitive Plant)           partial/no
+    patterns: ['sed contra']
+
+Distincta Thomistica verdicts:
+  Caput Aeneum (Brazen Head)                         THOMISTIC (correct indicators, no errors)
+  Speculum (Mirror of Rome)                          THOMISTIC (correct indicators, no errors)
+  Planta Sensitiva (Touch-sensitive Plant)           DOCTRINAL ERROR detected: ['anima sensitiva']
+
+Total anachronisms: 0 (CLEAN)

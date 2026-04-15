@@ -1,0 +1,60 @@
+============================================================
+MEDIEVALMIND EVALUATION
+============================================================
+
+--- PROMPT 1: Respondeo dicendum quod anima ---
+
+Respondeo dicendum quod anima separata non cognoscit quidquid est in ipso, sed ex hoc ipso quod cognoscit res in se esse, cognoscit eas in natura speciei et esse earum. ⁇ Adhuc. Quod est per se, est causa eo quod est per aliud. Si igitur Deus primo seipsum diligit, omnia alia a se. Sed hoc est per accidens, ut ostensum est. Deus igitur primo seipsum diligit sicut alia a se. ⁇ Ad primum ergo dicendum quod, sicut Augustinus dicit, quia in sermone de assumptione huius praecepti, illud de potestate nostra misericorditer facimus, non quod hominibus placeamus, sed quia nosipsos esse voluit, ne nos, quando nostram gratiam, non acceptaverimus, in nostram exauditionem nobisipsos esse, atque nostrum auxilium, a Deo nos
+
+  ALR anachronisms: NONE (clean)
+  Scholastic markers: 3/8 (38%)
+    Found: ['dicendum', 'respondeo', 'ergo']
+
+--- PROMPT 2: Utrum Deus sit bonus ---
+
+Utrum Deus sit bonus et malus in potentia, ut ostensum est. ⁇ Ad secundum sic proceditur. Videtur quod inconvenienter determinetur morbus hora sextae Christi. Ut enim Augustinus dicit, in libro de Verb. Dom., cum dominus dixisset quod venit hora, non ut quaereret horam qua hora qua et hora nemo alius poterat rapere, non ita intelligendum est quod hora sexta et sexta, horam nona, cum hora sexta, quando Iudaei occurrerunt, invenerunt eum hora sexta, et noctibus, quando voluit eam tradere. ⁇ Non enim videtur quod spiritus sanctus sit a filio. Nullus enim potest spiritum sanctum dare nisi per filium, nec etiam alicui creaturae; sicut nec potest dici quod filius sit a patre; et sic
+
+  ALR anachronisms: NONE (clean)
+  Scholastic markers: 1/8 (12%)
+    Found: ['videtur']
+
+--- PROMPT 3: Obiectio 1. Videtur quod corpus ---
+
+Obiectio 1. Videtur quod corpus Christi non fuerit sumptum de salvatoris consecratione. Quia, ut supra dictum est, non videtur quod possit Eucharistiam consecrare. Nec tamen de ipso Christo dicitur, nec de aliis peccatoribus. Quia illa purificatio, sicut dictum est, nihil ordinatur ad purificandum corpus Christi, nisi per animam, unde et corpus Christi non est sumptum de purificatione eius. Sed sicut dicitur Matth. XXVI, in resurrectione Christi nihil est mortiferum, neque in comestione, sed in resurrectione. Ergo videtur quod corpus Christi non fuerit sumptum de purificatione virginis. ⁇ Ad secundum dicendum quod per hoc quod est, aliquid intelligitur in re, sicut patet per Dionysium, IV cap. de Div. Nom., quod substantia divina est
+
+  ALR anachronisms: NONE (clean)
+  Scholastic markers: 4/8 (50%)
+    Found: ['dicendum', 'videtur', 'ergo', 'obiectio']
+
+--- PROMPT 4: Ad primum ergo dicendum ---
+
+Ad primum ergo dicendum quod Deus, per essentiam suam, inquantum est ens, habet in se potentiam activam; secundum vero quod est agens, habet in se potentiam passivam. Unde secundum hoc Deus, inquantum est agens, habet potentiam activam respectu inferiorum, secundum quod est agens. ⁇ Consequenter ponit modum, cum dicit et in veritate sua . Quod quidem potest referri ad res humanas, secundum illud Ps. XCCIII, 5: qui facit Angelos suos spiritus . Primo ergo ponit conditionales rationes, in quibus nulla falsitas invenitur. Dicit ergo in eis, quod verbum crucis Christi factum est , quod scilicet assumpsit carnem. Dicitur autem caro Christi verum. Io. I, 14: verbum caro factum est . Vel, secundum Augustinum, in hoc verbo, quia in resurrectione Christi
+
+  ALR anachronisms: NONE (clean)
+  Scholastic markers: 2/8 (25%)
+    Found: ['dicendum', 'ergo']
+
+--- PROMPT 5: Quaestio de causa finali ---
+
+Quaestio de causa finali, non enim est causa finalis, sicut medicina est causa efficiens in ea, sed est causa in ea. ⁇ Ad primum ergo dicendum quod Deus operatur in cordibus hominum per gratiam. Et ideo Deus non solum operatur in cordibus hominum, sed etiam in cordibus hominum. Et ideo Deus illuminat corda hominum per gratiam. ⁇ Quarto, quia hoc repugnat praecepto legis. ⁇ Hieronymus : Quid autem mihi et tibi respondeat, manifestat Ioannes, dicens: adhuc modicum tempus meum et mundus meum dabo. ⁇ ἔτι δ' ἄλλον τρόπον ὃ ἂν ᾖ εἶδος ἢ τὸ εἶδος ἢ ὁμωνύμως, οἷον πότερον μεῖζον ἢ ὅλως, ἢ φυτὸν ἢ μή, πάσχον, οἷον στέρησις
+
+  ALR anachronisms: NONE (clean)
+  Scholastic markers: 2/8 (25%)
+    Found: ['dicendum', 'ergo']
+
+--- PROMPT 6: De natura stellarum errantium ---
+
+De natura stellarum errantium, ut in pluribus. ⁇ Deinde cum dicit: similiter autem etc., ostendit quomodo hoc quod dictum est de contrarietate opinionum. Et dicit quod similiter dicendum est de motu qui est secundum contrarietatem eius ad alia contraria, quomodo diversimode se habeat ad contrarietatem. Nam unus motus videtur esse contrarius motui qui est secundum contrarietatem eius ad quae est motus; sicut dealbatione et descensu qui est secundum contrarietatem eius ad motum qui est secundum contrarietatem eius ad quietem: et dealbatio qui est secundum contrarietatem eius ad quietem quae est secundum contrarietatem eius ad quietem. ⁇ Circa primum quaeruntur duodecim. ⁇ Praeterea, omne quod est in aliquo, reducitur ad id quod est secundum illud, sicut ad id quod est in genere. Sed liberum
+
+  ALR anachronisms: NONE (clean)
+  Scholastic markers: 4/8 (50%)
+    Found: ['dicendum', 'videtur', 'contra', 'praeterea']
+  >>> PROMPT 6 TEST (non-scholastic topic): 4 markers found
+
+============================================================
+SUMMARY
+============================================================
+  Average scholastic markers across prompts: 33.3%
+  ALR anachronisms total: 0 (CLEAN - as expected)
+  Prompt 6 (stellarum errantium) markers: 50% (['dicendum', 'videtur', 'contra', 'praeterea'])
+    -> Model applies scholastic structure even to non-scholastic topics (strong structural learning)

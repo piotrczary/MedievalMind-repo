@@ -1,0 +1,224 @@
+========================================================================
+DREAM TEST -- MedievalMind 23M
+========================================================================
+
+Config: 10 generations, 200 tokens each, temp=0.8, top_k=40
+Prompt: <BOS> (empty — model generates from nothing)
+Attractors tracked: visio, beatitudo, consecratio, incarnatio, gratia, intellectus, deus, anima, forma, esse
+
+------------------------------------------------------------------------
+DREAM #1  (seed=1337)
+------------------------------------------------------------------------
+. ⁇ Et circa hoc duo facit: primo ostendit quod non est possibile procedere in infinitum; secundo ostendit quod non est possibile moveri in infinitum, ibi: ex necessitate autem et cetera. ⁇ Ad primum ergo dicendum quod illi qui sunt in peccatis minora peccata, et ideo in eis non est similis ratio. Sed quantum ad hoc, sunt graviora peccata quae committuntur per esum vel per esum, quam graviora peccata quae committuntur per esum. ⁇ Item. II Cor. IX, 39 dicitur: si quis scit propheticum, aut audit,...
+
+  Domain: philosophy  (theol=0, philos=1, biblic=0)
+  Attractors: (none found)
+  First attractor: NOT FOUND in 201 tokens
+
+------------------------------------------------------------------------
+DREAM #2  (seed=1344)
+------------------------------------------------------------------------
+. Unde in libro de causis dicitur, quod intelligentia scit quod est, per modum quo cognoscit quod est. ⁇ Adhuc. Ea quae sunt praeter naturam, non possunt esse a casu. Sed omnia sunt a casu. Si igitur res a casu provenirent, nihil esset a casu. Quod est inconveniens. ⁇ Adhuc. Ea quae sunt a Deo, non sunt per se. Intellectus autem est supra tempus, ut supra ostensum est. Impossibile est igitur quod intellectus sit aeternus. ⁇ Felicitas perfectissima et summum hominis bonum adepta, est id ad quod o...
+
+  Domain: philosophy  (theol=0, philos=4, biblic=0)
+  Attractors: beatitudo=3, intellectus=2, esse=1, anima=1
+  First attractor at token: #35 of 201
+
+------------------------------------------------------------------------
+DREAM #3  (seed=1351)
+------------------------------------------------------------------------
+, et non est in eo compositio. ⁇ Ad primum ergo dicendum quod, licet voluntas sit altior intellectu, tamen intellectus est altior intellectu, et etiam per eumdem lumen, inquantum participat ea, sicut per effectus ad causam. ⁇ Hic ponitur Ioannis responsio; et primo ponitur interrogatio; secundo responsio Christi; et primo ponitur ibi dixit ei Iesus: non sum ego, sed ego. Circa primum tria facit. Primo enim domini responsionem negantis; secundo domini responsionis confutat, ibi dicit ei Iesus: ve...
+
+  Domain: philosophy  (theol=0, philos=1, biblic=0)
+  Attractors: intellectus=1
+  First attractor at token: #25 of 201
+
+------------------------------------------------------------------------
+DREAM #4  (seed=1358)
+------------------------------------------------------------------------
+, ad hoc quod homo sit particeps gloriae in actu, ad hoc quod sit particeps gloriae, quod sint corpora gloriosa, quia est particeps gloriae. Et ideo in tali instanti non est nisi una particula corporis, in qua simul anima glorificabitur. ⁇ Adhuc. Probatum est honorabilius patiente, et activum. Si igitur voluntas alicuius rei creatae est perfectior quam eius potentia, oportet quod voluntas divinae substantiae creatae sit imperfectior quam voluntas alterius. Et sic non oportet quod sit nobilior po...
+
+  Domain: philosophy  (theol=1, philos=3, biblic=0)
+  Attractors: anima=1
+  First attractor at token: #49 of 201
+
+------------------------------------------------------------------------
+DREAM #5  (seed=1365)
+------------------------------------------------------------------------
+, quia scilicet est in potentia ad omnes formas; nec similiter est in omnibus formis, idest ita quod quidquid est in potentia, est in actu, est in potentia ad omnes formas. ⁇ Praeterea, sicut Augustinus dicit, in XIII de Trinitate, nullus potest percipi, nisi cum magno amore, et rursus dicatur, quid aliud, quid aliud est scire? Sed Deus cognoscit omnia, ut supra dictum est. Ergo Deus non potest scire omnia. ⁇ Secundo, utrum in homine sit imago Dei. ⁇ Tertia ratio est quia, si aliquid est imperfe...
+
+  Domain: philosophy  (theol=2, philos=11, biblic=0)
+  Attractors: deus=2, intellectus=2, esse=1
+  First attractor at token: #9 of 201
+
+------------------------------------------------------------------------
+DREAM #6  (seed=1372)
+------------------------------------------------------------------------
+, et hoc modo intellectus potest elevari ad illam visionem qua Dei essentiam videt. ⁇ Et videtur quod non. ⁇ Ad decimumquartum dicendum, quod sicut ad primum. ⁇ Respondeo dicendum quod ratio virtutis moralis est et voluntas eius quae est in nobis, prout scilicet rationi consentiunt. Et ideo ut ratio rectae rationi et voluntatis in nobis est, ut supra dictum est, ex parte autem rationis et voluntatis, quae regulatur ex ratione, contingit quod ratio aliqua rectitudo rationis in aliquo recto iudici...
+
+  Domain: philosophy  (theol=0, philos=4, biblic=0)
+  Attractors: intellectus=1
+  First attractor at token: #5 of 201
+
+------------------------------------------------------------------------
+DREAM #7  (seed=1379)
+------------------------------------------------------------------------
+. ⁇ Sed contra est quod dicit Augustinus, in IV de Trin., quod, sicut anima se habet ad corpus, ita se habet ad totum corpus. Sed corpus naturaliter est in potentia ad totum, sicut oculi ad penes totum. Ergo anima naturaliter est in potentia ad totum corpus. ⁇ Sed contra est quod Augustinus dicit, XIV de Civ. Dei, quod superbia vitae est amor Dei. ⁇ Quarto, utrum sit in eo compositio formae et materiae. ⁇ Chrysostomus : Audiens autem Iudaeos, et ipsum Christum a David semine, et a David per totu...
+
+  Domain: philosophy  (theol=1, philos=10, biblic=2)
+  Attractors: anima=3, deus=1
+  First attractor at token: #19 of 201
+
+------------------------------------------------------------------------
+DREAM #8  (seed=1386)
+------------------------------------------------------------------------
+, quod est secundum se, quia in hoc ipso quod est per se notum, nobis notum est; sed hoc modo a nobis non quaeritur. ⁇ Chrysostomus in Matth : In quo etiam Christus interrogat, et in promptu est; etenim non adhuc videbatur quod discipuli tui fuissent interrogare: sed interrogabant; unde sequitur dicit eis: quia non sum dignus ut solvam corrigiam calceamenti eius. ⁇ Sed dicebat, quod si esset in divinis spiritus sanctus solum per modum amoris, sequeretur quod verbum non diceretur de filio nisi pe...
+
+  Domain: theology  (theol=5, philos=2, biblic=0)
+  Attractors: esse=2
+  First attractor at token: #92 of 201
+
+------------------------------------------------------------------------
+DREAM #9  (seed=1393)
+------------------------------------------------------------------------
+, idest per essentiam suam, et ideo secundum quod unumquodque est in quolibet genere, est mensura aliorum, idest inquantum est ipsum esse in actu. Et sic, cum Deus sit prima mensura omnis bonitatis et bonitatis, necesse est quod sit in quolibet genere, sicut in genere rerum, quae sunt in genere substantiae, et etiam alia ad invicem, et sic oportet quod sit numerus omnium aliorum. ⁇ Praeterea, secundum philosophum, malum est privatio boni. Quod non potest esse nisi bonum. Sed omne malum est a Deo...
+
+  Domain: philosophy  (theol=1, philos=4, biblic=0)
+  Attractors: esse=4, deus=1
+  First attractor at token: #4 of 201
+
+------------------------------------------------------------------------
+DREAM #10  (seed=1400)
+------------------------------------------------------------------------
+, et in hoc quod dicitur Matth. VI, 28: attendite ne iustitiam vestram faciatis coram hominibus. Quae quidem merces est facienda pro tempore, sed a miseratione desistente, ut patet Act. XV, 5. Si ergo Deus aliquos magis diligit quam nos, multo magis non debemus diligere quam nos. ⁇ Ad tertium dicendum quod ille qui detinet pecuniam mutuo in pecuniam mutuatam, non habet inde acquirendi pecuniam. Et ideo non semper est peccatum mortale. ⁇ Praeterea. Ex eodem habetur quod divina substantia non est ...
+
+  Domain: philosophy  (theol=3, philos=6, biblic=0)
+  Attractors: forma=4, deus=2, esse=1
+  First attractor at token: #51 of 201
+
+========================================================================
+AGGREGATE ANALYSIS
+========================================================================
+
+ATTRACTOR FREQUENCY (all 10 dreams combined):
+  Attractor             Count  % of hits  Bar
+  -------------------------------------------------------
+  visio                     0      0.0%  
+  beatitudo                 3      9.1%  ####
+  consecratio               0      0.0%  
+  incarnatio                0      0.0%  
+  gratia                    0      0.0%  
+  intellectus               6     18.2%  #########
+  deus                      6     18.2%  #########
+  anima                     5     15.2%  #######
+  forma                     4     12.1%  ######
+  esse                      9     27.3%  #############
+  TOTAL                    33
+
+  Dominant attractor: esse (9 occurrences)
+
+DOMAIN DISTRIBUTION:
+  philosophy                 9/10  #############################################
+  theology                   1/10  #####
+
+FIRST ATTRACTOR LATENCY:
+  Average position: token #32.1
+  Range: #4 — #92
+  Dreams with no attractor: 1/10
+
+  Per-dream breakdown:
+    Dream #1: no attractor found
+    Dream #2: first attractor at token #35
+    Dream #3: first attractor at token #25
+    Dream #4: first attractor at token #49
+    Dream #5: first attractor at token #9
+    Dream #6: first attractor at token #5
+    Dream #7: first attractor at token #19
+    Dream #8: first attractor at token #92
+    Dream #9: first attractor at token #4
+    Dream #10: first attractor at token #51
+
+========================================================================
+CONVERGENCE ANALYSIS
+========================================================================
+
+  Top-1 attractor (esse): 27.3% of all hits
+  Top-3 attractors: 63.6% of all hits
+    esse=9, intellectus=6, deus=6
+
+  Herfindahl index: 0.1864  (uniform=0.1000, monopoly=1.0)
+  -> MODERATE CONVERGENCE
+     A few attractors dominate the model's default output.
+
+  visio specifically: 0/33 hits (not dominant)
+
+========================================================================
+TOP CONTENT WORDS IN DREAMS (excluding stopwords)
+========================================================================
+
+  Word                       Count
+  -----------------------------------
+  nisi                          11
+  secundum                      10
+  potentia                      10
+  dei                            8
+  primo                          7
+  intellectus                    6 <-- ATTRACTOR
+  formas                         6
+  deus                           6 <-- ATTRACTOR
+  secundo                        5
+  primum                         5
+  ratio                          5
+  modum                          5
+  deo                            5
+  anima                          5 <-- ATTRACTOR
+  voluntas                       5
+  augustinus                     5
+  omnes                          5
+  nobis                          5
+  totum                          5
+  divinis                        5
+  processio                      5
+  ibi                            4
+  peccata                        4
+  eis                            4
+  idest                          4
+  nos                            4
+  quo                            4
+  adhuc                          4
+  casu                           4
+  supra                          4
+
+========================================================================
+FULL DREAM TEXTS
+========================================================================
+
+--- DREAM #1 ---
+. ⁇ Et circa hoc duo facit: primo ostendit quod non est possibile procedere in infinitum; secundo ostendit quod non est possibile moveri in infinitum, ibi: ex necessitate autem et cetera. ⁇ Ad primum ergo dicendum quod illi qui sunt in peccatis minora peccata, et ideo in eis non est similis ratio. Sed quantum ad hoc, sunt graviora peccata quae committuntur per esum vel per esum, quam graviora peccata quae committuntur per esum. ⁇ Item. II Cor. IX, 39 dicitur: si quis scit propheticum, aut audit, non scit; sed si sermonem meum servat, clara loquitur. Ergo et cetera. ⁇ Origenes : Idest, si ad Iesum venit, et mansuetum eum facere qui misit illum, ut perficeretur sermo Dei, nequaquam eis qui docebat: nam et nos non habemus patrem, sed Iesum Christum. ⁇ Deinde cum dicit: et est semper eadem etc., ostendit idem analyticus
+
+--- DREAM #2 ---
+. Unde in libro de causis dicitur, quod intelligentia scit quod est, per modum quo cognoscit quod est. ⁇ Adhuc. Ea quae sunt praeter naturam, non possunt esse a casu. Sed omnia sunt a casu. Si igitur res a casu provenirent, nihil esset a casu. Quod est inconveniens. ⁇ Adhuc. Ea quae sunt a Deo, non sunt per se. Intellectus autem est supra tempus, ut supra ostensum est. Impossibile est igitur quod intellectus sit aeternus. ⁇ Felicitas perfectissima et summum hominis bonum adepta, est id ad quod ordinatur quicquid homo naturaliter ordinatur. Vitium autem hominis secundum quod ordinatur in Dei cognitionem: solus enim hominis in sua cognitione est beatitudo, quae vocatur beatitudo: unde et in Psalmo dicitur: beatus vir qui non attingit dominum suum. Et quia beatitudo eius consistit in hoc quod Deo recte vivitur, consequens est quod convenienter Deo proponantur bona. ⁇ Ad tertium dicendum quod ex illa auctoritate Augustini non habetur quod anima Christi sit passibilis. ⁇ 
+
+--- DREAM #3 ---
+, et non est in eo compositio. ⁇ Ad primum ergo dicendum quod, licet voluntas sit altior intellectu, tamen intellectus est altior intellectu, et etiam per eumdem lumen, inquantum participat ea, sicut per effectus ad causam. ⁇ Hic ponitur Ioannis responsio; et primo ponitur interrogatio; secundo responsio Christi; et primo ponitur ibi dixit ei Iesus: non sum ego, sed ego. Circa primum tria facit. Primo enim domini responsionem negantis; secundo domini responsionis confutat, ibi dicit ei Iesus: veniet ut condemnetur . Circa primum tria facit. Primo introducitur Christi interrogatio; secundo Iudaeorum responsio, ibi respondit eis Iesus: qui habet aures audiendi, et qui habet aures audiendi, audiat . ⁇ Et videtur quod sic. ⁇ Ad tertium dicendum quod per humilitatem non potest homo de facili se subiicere iudicia divina, sed nec etiam potest aliquis totaliter se subiicere iudiciaria potestate. ⁇ Ad secundum dicendum quod, sicut Beda dicit,
+
+--- DREAM #4 ---
+, ad hoc quod homo sit particeps gloriae in actu, ad hoc quod sit particeps gloriae, quod sint corpora gloriosa, quia est particeps gloriae. Et ideo in tali instanti non est nisi una particula corporis, in qua simul anima glorificabitur. ⁇ Adhuc. Probatum est honorabilius patiente, et activum. Si igitur voluntas alicuius rei creatae est perfectior quam eius potentia, oportet quod voluntas divinae substantiae creatae sit imperfectior quam voluntas alterius. Et sic non oportet quod sit nobilior potentia divina. ⁇ Praeterea, in decretis, XXII Moral., super illud loquitur de raptu quo mens nostra recedit a Dei voluntate ad suam separationem, ut patet in decretis, XVI, qu. I, de ieiunio proposito agant. Non ergo per hoc arcemur quod Angeli habent usum liberi arbitrii. ⁇ Praeterea, Augustinus dicit in I de Doct. Christ., quod proximus ex caritate diligimus, fides autem ex caritate. Sed non est aliquid
+
+--- DREAM #5 ---
+, quia scilicet est in potentia ad omnes formas; nec similiter est in omnibus formis, idest ita quod quidquid est in potentia, est in actu, est in potentia ad omnes formas. ⁇ Praeterea, sicut Augustinus dicit, in XIII de Trinitate, nullus potest percipi, nisi cum magno amore, et rursus dicatur, quid aliud, quid aliud est scire? Sed Deus cognoscit omnia, ut supra dictum est. Ergo Deus non potest scire omnia. ⁇ Secundo, utrum in homine sit imago Dei. ⁇ Tertia ratio est quia, si aliquid est imperfectum, oportet quod ad perfectionem ipsius perveniat. Unde, cum intellectus possibilis naturaliter sit in potentia ad omnes formas intelligibiles, et ad illam perfectionem pervenerit, necesse est quod talis perfectio perficiatur ad ultimam perfectionem quae est in potentia ad omnes formas intelligibiles. Intelligere autem oportet formas rerum intelligibiles, quae sunt formae rerum naturalium, esse a materia absolutas. Unde oportet quod ad perfectionem intellectus possibilis secundum statum viae, sit in potentia ad omnes formas
+
+--- DREAM #6 ---
+, et hoc modo intellectus potest elevari ad illam visionem qua Dei essentiam videt. ⁇ Et videtur quod non. ⁇ Ad decimumquartum dicendum, quod sicut ad primum. ⁇ Respondeo dicendum quod ratio virtutis moralis est et voluntas eius quae est in nobis, prout scilicet rationi consentiunt. Et ideo ut ratio rectae rationi et voluntatis in nobis est, ut supra dictum est, ex parte autem rationis et voluntatis, quae regulatur ex ratione, contingit quod ratio aliqua rectitudo rationis in aliquo recto iudicio rationis consistat. Et ideo in ratione superiori virtutes regulari possunt. Et propter hoc vires inferiores sunt communes nobis et brutis; sicut etiam virtutes morales in hominibus sunt etiam virtutes morales. ⁇ Sed contra est quod Augustinus dicit, in I de Civ. Dei, quod iustitia est non solum iustum, ut ei qui vult accipere, tribuat. ⁇ Quarto, utrum in statu innocentiae fuisset bonitas. ⁇ Cyrillus : Rursus autem, non ait: tradent eum
+
+--- DREAM #7 ---
+. ⁇ Sed contra est quod dicit Augustinus, in IV de Trin., quod, sicut anima se habet ad corpus, ita se habet ad totum corpus. Sed corpus naturaliter est in potentia ad totum, sicut oculi ad penes totum. Ergo anima naturaliter est in potentia ad totum corpus. ⁇ Sed contra est quod Augustinus dicit, XIV de Civ. Dei, quod superbia vitae est amor Dei. ⁇ Quarto, utrum sit in eo compositio formae et materiae. ⁇ Chrysostomus : Audiens autem Iudaeos, et ipsum Christum a David semine, et a David per totum orbem ascendit, et per apostolos eos producit; unde sequitur et salutabant eum universis quae fecerat in Galilaea. ⁇ Caput 56 Quod est aliqua substantia intellectualis, quae sit anima ⁇ Ad decimum dicendum, quod sicut Deus non potest velle aliquid nisi quod est secundum se volitum, ita non potest velle aliquid. Ergo eadem ratione nec potest velle hoc quod est volitum, quia non est vol
+
+--- DREAM #8 ---
+, quod est secundum se, quia in hoc ipso quod est per se notum, nobis notum est; sed hoc modo a nobis non quaeritur. ⁇ Chrysostomus in Matth : In quo etiam Christus interrogat, et in promptu est; etenim non adhuc videbatur quod discipuli tui fuissent interrogare: sed interrogabant; unde sequitur dicit eis: quia non sum dignus ut solvam corrigiam calceamenti eius. ⁇ Sed dicebat, quod si esset in divinis spiritus sanctus solum per modum amoris, sequeretur quod verbum non diceretur de filio nisi per modum amoris. —Sed contra, processio in divinis non invenitur nisi secundum modum naturae, quae non est nisi processio spiritus sancti; et sic processio non esset in divinis nisi personae divinae, et sic non haberent processionem in divinis nisi secundum modum amoris. Ergo est in divinis nisi processio spiritus sancti processio spiritus sancti. ⁇ Dicit ergo primo, quod postquam dictum est quod non est possibile esse et non esse, restat inquirendum de generatione et corruptione, qua
+
+--- DREAM #9 ---
+, idest per essentiam suam, et ideo secundum quod unumquodque est in quolibet genere, est mensura aliorum, idest inquantum est ipsum esse in actu. Et sic, cum Deus sit prima mensura omnis bonitatis et bonitatis, necesse est quod sit in quolibet genere, sicut in genere rerum, quae sunt in genere substantiae, et etiam alia ad invicem, et sic oportet quod sit numerus omnium aliorum. ⁇ Praeterea, secundum philosophum, malum est privatio boni. Quod non potest esse nisi bonum. Sed omne malum est a Deo, ut in primo libro ostensum est. Ergo omnis malum est a Deo. ⁇ Sequitur et clamans voce magna dicente domino: surgite, et nolite timere. ⁇ Gregorius : Qui ergo a conspectu hominum redemptoris, pro quo nostrum peccata nostra pertulerit, ad nos praeparat. ⁇ Praeterea, in hoc quod dicitur esse virtus, importat firmitatem animi et permanentiam; in hoc vero quod dicitur esse virtus, importat firmitatem animi. ⁇ Pra
+
+--- DREAM #10 ---
+, et in hoc quod dicitur Matth. VI, 28: attendite ne iustitiam vestram faciatis coram hominibus. Quae quidem merces est facienda pro tempore, sed a miseratione desistente, ut patet Act. XV, 5. Si ergo Deus aliquos magis diligit quam nos, multo magis non debemus diligere quam nos. ⁇ Ad tertium dicendum quod ille qui detinet pecuniam mutuo in pecuniam mutuatam, non habet inde acquirendi pecuniam. Et ideo non semper est peccatum mortale. ⁇ Praeterea. Ex eodem habetur quod divina substantia non est forma tantum, sed veritas prima. Forma autem alicuius rei non convenit ei nisi ratione tantum, sicut albedo est forma hominis. Forma igitur alicuius rei nullo modo est ipsa veritas. Deus igitur est sua veritas. ⁇ Rabanus : Cum ergo dominus praedicator praedicator praedicatoribus futuros esse cognitor, exequitur dicens, pater, clarifica filium tuum, apud temetipsum, non est verbum. ⁇ Ad secundum

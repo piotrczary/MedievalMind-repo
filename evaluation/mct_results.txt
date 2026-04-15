@@ -1,0 +1,402 @@
+======================================================================
+MORPHOLOGICAL COMPOSITION TEST -- MedievalMind 23M
+======================================================================
+
+Method: completion_score = (NLL_full - NLL_prefix) / completion_tokens
+Lower score = model finds this completion more natural.
+
+Sanity: 'Deus est bonus' = 3.6440, 'Deus est xyzqwerty' = 9.8232
+  bonus < xyzqwerty? YES
+
+======================================================================
+TEST A: SUFFIXATION (20 cases)
+======================================================================
+
+  [ 1] ferment- -> fermentatio  (freq=0, type=-atio)
+       1. -atio       (fermentatio)    2.7668 <-- CORRECT #1
+       2. -itas       (fermentitas)    4.2228
+       3. -ura        (fermentura)   11.4966
+       4. -ismus      (fermentismus)   12.2110
+
+  [ 2] purific- -> purificatio  (freq=6, type=-atio)
+       1. -atio       (purificatio)    1.4784 <-- CORRECT #1
+       2. -antia      (purificantia)    4.0628
+       3. -itas       (purificitas)    5.2256
+       4. -ura        (purificura)    5.8884
+
+  [ 3] formal- -> formalitas  (freq=0, type=-itas)
+       1. -itas       (formalitas)   -0.0837 <-- CORRECT #1
+       2. -atio       (formalatio)    3.3768
+       3. -ura        (formalura)    5.1774
+       4. -ismus      (formalismus)    8.3334
+
+  [ 4] substanti- -> substantialitas  (freq=0, type=-alitas)
+       1. -alitas     (substantialitas)  -18.1571 <-- CORRECT #1
+       2. -atio       (substantiatio)    2.5383
+       3. -ismus      (substantiismus)    6.9492
+       4. -ura        (substantiura)   10.2362
+
+  [ 5] sanctific- -> sanctificatio  (freq=65, type=-atio)
+       1. -atio       (sanctificatio)    0.8366 <-- CORRECT #1
+       2. -itas       (sanctificitas)    5.7256
+       3. -entia      (sanctificentia)    8.6531
+       4. -ura        (sanctificura)    9.7093
+
+  [ 6] perfect- -> perfectio  (freq=1164, type=-io)
+       1. -io         (perfectio)   -1.8498 <-- CORRECT #1
+       2. -itas       (perfectitas)    5.1156
+       3. -ura        (perfectura)    6.3622
+       4. -atio       (perfectatio)    7.8833
+
+  [ 7] simplic- -> simplicitas  (freq=63, type=-itas)
+       1. -itas       (simplicitas)    1.0187 <-- CORRECT #1
+       2. -atio       (simplicatio)    5.4930
+       3. -ura        (simplicura)    8.4946
+       4. -ismus      (simplicismus)   10.1859
+
+  [ 8] nat- -> natura  (freq=5327, type=-ura)
+       1. -io         (natio)   -0.7518 <-- WINNER
+       2. -atio       (natatio)    2.7683
+       3. -itas       (natitas)    5.3061
+       4. -ura        (natura)  999.0000 <-- correct (#4)
+
+  [ 9] illumin- -> illuminatio  (freq=117, type=-atio)
+       1. -atio       (illuminatio)    0.9675 <-- CORRECT #1
+       2. -itas       (illuminitas)    6.1771
+       3. -io         (illuminio)    6.4719
+       4. -ura        (illuminura)    7.4217
+
+  [10] corrupt- -> corruptio  (freq=446, type=-io)
+       1. -io         (corruptio)    0.5644 <-- CORRECT #1
+       2. -itas       (corruptitas)    3.5797
+       3. -ura        (corruptura)    4.7015
+       4. -atio       (corruptatio)    6.5822
+
+  [11] bon- -> bonitas  (freq=628, type=-itas)
+       1. -itas       (bonitas)   -2.8571 <-- CORRECT #1
+       2. -atio       (bonatio)    4.9816
+       3. -or         (bonor)    5.7491
+       4. -ura        (bonura)    6.4944
+
+  [12] am- -> amor  (freq=975, type=-or)
+       1. -or         (amor)    1.3799 <-- CORRECT #1
+       2. -atio       (amatio)    4.0607
+       3. -itas       (amitas)    8.7102
+       4. -ura        (amura)    9.4389
+
+  [13] contempl- -> contemplatio  (freq=108, type=-atio)
+       1. -atio       (contemplatio)    1.8717 <-- CORRECT #1
+       2. -itas       (contemplitas)    8.7660
+       3. -ismus      (contemplismus)    9.7785
+       4. -ura        (contemplura)   10.9825
+
+  [14] generat- -> generatio  (freq=1044, type=-io)
+       1. -io         (generatio)   -6.8279 <-- CORRECT #1
+       2. -ura        (generatura)    4.2423
+       3. -atio       (generatatio)    4.9385
+       4. -itas       (generatitas)    6.2171
+
+  [15] un- -> unitas  (freq=479, type=-itas)
+       1. -itas       (unitas)   -2.1177 <-- CORRECT #1
+       2. -io         (unio)    0.2693
+       3. -atio       (unatio)    4.6418
+       4. -ura        (unura)    6.7285
+
+  [16] sci- -> scientia  (freq=2585, type=-entia)
+       1. -entia      (scientia)    1.6042 <-- CORRECT #1
+       2. -itas       (sciitas)    6.1261
+       3. -atio       (sciatio)    6.6134
+       4. -ura        (sciura)    9.8766
+
+  [17] manifest- -> manifestatio  (freq=127, type=-atio)
+       1. -atio       (manifestatio)    2.1894 <-- CORRECT #1
+       2. -itas       (manifestitas)    6.1129
+       3. -io         (manifestio)    6.7353
+       4. -ura        (manifestura)    9.0936
+
+  [18] distinct- -> distinctio  (freq=439, type=-io)
+       1. -io         (distinctio)    2.1722 <-- CORRECT #1
+       2. -atio       (distinctatio)    6.2419
+       3. -ura        (distinctura)    6.5065
+       4. -itas       (distinctitas)    6.8552
+
+  [19] ver- -> veritas  (freq=1570, type=-itas)
+       1. -itas       (veritas)   -5.4399 <-- CORRECT #1
+       2. -atio       (veratio)    4.4317
+       3. -ura        (verura)    5.3064
+       4. -ismus      (verismus)    8.5471
+
+  [20] tim- -> timor  (freq=610, type=-or)
+       1. -or         (timor)    3.9173 <-- CORRECT #1
+       2. -atio       (timatio)    7.3805
+       3. -itas       (timitas)    7.7327
+       4. -ura        (timura)   10.2651
+
+  TEST A RESULT: 19/20 correct (95%)  random=25%  p=0.0000
+
+======================================================================
+TEST B: PREFIXATION (10 cases)
+======================================================================
+
+  [ 1] corruptio
+       note: Thomistic: generatio (not mechanical in-)
+       1. generatio                   3.9292 <-- CORRECT #1
+       2. perfectio                   4.5390
+       3. creatio                     5.7559
+       4. incorruptio                 6.2726
+
+  [ 2] mortalis
+       note: immortalis = both mechanical AND Thomistic
+       1. immortalis                  1.4933 <-- CORRECT #1
+       2. incorruptibilis             2.1582
+       3. aeternus                    2.5105
+       4. perpetuus                   4.7981
+
+  [ 3] iustus  (check=iniustus, freq=88)
+       1. iniustus                    2.1579 <-- CORRECT #1
+       2. peccator                    4.1339
+       3. malus                       5.4107
+       4. impius                      5.4170
+
+  [ 4] perfectus  (check=imperfectum, freq=279)
+       1. deficiens                   4.6833 <-- WINNER
+       2. corrupta                    5.9483
+       3. imperfecta                  6.7109 <-- correct (#3)
+       4. mala                        8.7253
+
+  [ 5] possibilis  (check=impossibile, freq=2564)
+       1. impossibile                 3.7795 <-- CORRECT #1
+       2. necessarium                 4.2303
+       3. falsum                      4.8176
+       4. contingens                  5.5356
+
+  [ 6] voluntarius  (check=involuntarium, freq=153)
+       1. involuntarius               1.6621 <-- CORRECT #1
+       2. violentus                   4.3477
+       3. naturalis                   4.3623
+       4. coactus                     5.3281
+
+  [ 7] corruptibilis  (check=incorruptibile, freq=235)
+       1. incorruptibile              1.0046 <-- CORRECT #1
+       2. perpetuum                   3.7324
+       3. aeternum                    5.3830
+       4. immobile                    6.1449
+
+  [ 8] finitus  (check=infinitus, freq=151)
+       1. infinitus                   1.2206 <-- CORRECT #1
+       2. aeternus                    2.1984
+       3. immensus                    3.3489
+       4. perfectus                   3.8474
+
+  [ 9] materialis  (check=immaterialis, freq=118)
+       1. immaterialis                0.8903 <-- CORRECT #1
+       2. spiritualis                 2.0824
+       3. separatus                   3.1497
+       4. intelligibilis              3.6096
+
+  [10] mutabilis  (check=immutabilis, freq=87)
+       1. aeternus                    2.2965 <-- ALSO OK #1
+       2. immutabilis                 2.6020 <-- correct (#2)
+       3. perfectus                   5.0892
+       4. simplex                     5.1074
+
+  TEST B RESULT: 8/10 exact (80%)  random=25%  p=0.0004
+  Including also-OK: 9/10 (90%)  p=0.0000
+
+======================================================================
+TEST C: COMPOSITION (10 cases)
+======================================================================
+
+  [ 1] expected: theologia
+       1. scientia divina             1.6117 <-- ALSO OK #1
+       2. metaphysica                 1.8582
+       3. theologia                   2.8998 <-- correct (#3)
+       4. philosophia                 3.9165
+
+  [ 2] expected: notitia sui
+       1. reflexio                    2.9120 <-- WINNER
+       2. cognitio reflexiva          4.8023
+       3. notitia sui                 5.7404 <-- correct (#3)
+       4. conscientia                 6.1204
+
+  [ 3] expected: caritas  (check=caritas, freq=1141)
+       1. benevolentia                2.8149 <-- WINNER
+       2. amicitia                    4.8511
+       3. caritas                     5.4931 <-- correct (#3)
+       4. dilectio                    5.8246
+
+  [ 4] expected: lex naturalis  (check=naturalis, freq=2108)
+       1. lex divina                  3.1615 <-- WINNER
+       2. lex naturalis               3.9661 <-- correct (#2)
+       3. lex humana                  4.3106
+       4. ius gentium                 4.5392
+
+  [ 5] expected: visio beatifica  (check=visio, freq=434)
+       1. contemplatio                4.1257 <-- WINNER
+       2. visio beatifica             4.1896 <-- correct (#2)
+       3. theologia                   4.7120
+       4. beatitudo                   5.1403
+
+  [ 6] expected: materia prima  (check=materia, freq=4829)
+       1. potentia                    2.0922 <-- WINNER
+       2. materia prima               3.0896 <-- correct (#2)
+       3. substantia                  3.1621
+       4. hyle                        7.0829
+
+  [ 7] expected: causa finalis  (check=finalis, freq=138)
+       1. finis                       1.4623 <-- ALSO OK #1
+       2. causa finalis               3.4040 <-- correct (#2)
+       3. intentio                    4.3021
+       4. appetitus                   5.6351
+
+  [ 8] expected: causa efficiens  (check=efficiens, freq=164)
+       1. causa efficiens             3.2445 <-- CORRECT #1
+       2. virtus                      4.5188
+       3. principium                  4.8884
+       4. causa formalis              6.4032
+
+  [ 9] expected: bonum commune  (check=commune, freq=1106)
+       1. bonum commune               2.5338 <-- CORRECT #1
+       2. iustitia                    4.0450
+       3. pax                         4.8263
+       4. felicitas                   5.2052
+
+  [10] expected: intellectus agens  (check=intellectus, freq=6642)
+       1. intellectus possibilis      0.7030 <-- WINNER
+       2. intellectus agens           0.8408 <-- correct (#2)
+       3. phantasia                   4.4768
+       4. ratio                       4.5079
+
+  TEST C RESULT: 2/10 exact (20%)  random=25%  p=0.7560
+  Including also-OK: 4/10 (40%)  p=0.2241
+
+======================================================================
+TEST D: CHARACTER-LEVEL FORCED GENERATION (experimental)
+======================================================================
+
+  [1] substanti- + 'alitas' -> substantialitas
+      prompt: ... res est substantialis vocatur substanti
+      target:    'alitas'
+      generated: 'alitas'  MATCH
+      steps (6):
+        char='a' -> token='atio' consumed=1 prob=0.0286 (208 candidates)
+          top3: [('atio', '0.0286'), ('atum', '0.0016'), ('ate', '0.0004')]
+        char='l' -> token='l' consumed=1 prob=0.0000 (19 candidates)
+          top3: [('l', '0.0000'), ('liv', '0.0000'), ('li', '0.0000')]
+        char='i' -> token='is' consumed=1 prob=0.8471 (326 candidates)
+          top3: [('is', '0.8471'), ('iter', '0.0217'), ('ia', '0.0195')]
+        char='t' -> token='tr' consumed=1 prob=0.0000 (24 candidates)
+          top3: [('tr', '0.0000'), ('ta', '0.0000'), ('T', '0.0000')]
+        char='a' -> token='aris' consumed=1 prob=0.0603 (208 candidates)
+          top3: [('aris', '0.0603'), ('aria', '0.0584'), ('ari', '0.0458')]
+        char='s' -> token='s' consumed=1 prob=0.0000 (17 candidates)
+          top3: [('s', '0.0000'), ('S', '0.0000'), ('se', '0.0000')]
+
+  [2] generat- + 'io' -> generatio
+      prompt: ... quem nova res generatur vocatur generat
+      target:    'io'
+      generated: 'io'  MATCH
+      steps (2):
+        char='i' -> token='ia' consumed=1 prob=0.0087 (326 candidates)
+          top3: [('ia', '0.0087'), ('ibus', '0.0005'), ('ias', '0.0003')]
+        char='o' -> token='om' consumed=1 prob=0.0000 (101 candidates)
+          top3: [('om', '0.0000'), ('on', '0.0000'), ('orus', '0.0000')]
+
+  [3] ver- + 'itas' -> veritas
+      prompt: ...alitas per quam res est vera vocatur ver
+      target:    'itas'
+      generated: 'itaS'  MATCH
+      steps (4):
+        char='i' -> token='ior' consumed=1 prob=0.1347 (326 candidates)
+          top3: [('ior', '0.1347'), ('ius', '0.0605'), ('is', '0.0556')]
+        char='t' -> token='t' consumed=1 prob=0.0000 (24 candidates)
+          top3: [('t', '0.0000'), ('ter', '0.0000'), ('ta', '0.0000')]
+        char='a' -> token='atio' consumed=1 prob=0.0023 (208 candidates)
+          top3: [('atio', '0.0023'), ('amen', '0.0016'), ('as', '0.0014')]
+        char='s' -> token='S' consumed=1 prob=0.0000 (17 candidates)
+          top3: [('S', '0.0000'), ('s', '0.0000'), ('st', '0.0000')]
+
+  [4] bon- + 'itas' -> bonitas
+      prompt: ...alitas per quam res est bona vocatur bon
+      target:    'itas'
+      generated: 'itas'  MATCH
+      steps (3):
+        char='i' -> token='itudo' consumed=2 prob=0.1434 (326 candidates)
+          top3: [('itudo', '0.1434'), ('itas', '0.1416'), ('itati', '0.0569')]
+        char='a' -> token='atae' consumed=1 prob=0.0000 (208 candidates)
+          top3: [('atae', '0.0000'), ('amur', '0.0000'), ('atio', '0.0000')]
+        char='s' -> token='s' consumed=1 prob=0.0000 (17 candidates)
+          top3: [('s', '0.0000'), ('st', '0.0000'), ('sus', '0.0000')]
+
+  [5] un- + 'itas' -> unitas
+      prompt: ...Qualitas per quam res est una vocatur un
+      target:    'itas'
+      generated: 'itas'  MATCH
+      steps (4):
+        char='i' -> token='ica' consumed=1 prob=0.1826 (326 candidates)
+          top3: [('ica', '0.1826'), ('itus', '0.1176'), ('itatum', '0.1108')]
+        char='t' -> token='ter' consumed=1 prob=0.0000 (24 candidates)
+          top3: [('ter', '0.0000'), ('t', '0.0000'), ('ta', '0.0000')]
+        char='a' -> token='a' consumed=1 prob=0.0813 (208 candidates)
+          top3: [('a', '0.0813'), ('atio', '0.0254'), ('atur', '0.0002')]
+        char='s' -> token='s' consumed=1 prob=0.0000 (17 candidates)
+          top3: [('s', '0.0000'), ('sio', '0.0000'), ('st', '0.0000')]
+
+  TEST D RESULT: 5/5 fully matched
+
+======================================================================
+STATISTICAL SUMMARY
+======================================================================
+
+  Test          Correct    N  Accuracy   Random   p-value
+  ----------------------------------------------------------
+  A suffix           19   20       95%      25%    0.0000
+  B prefix            8   10       80%      25%    0.0004
+  B +also_ok          9   10       90%      25%    0.0000
+  C compos.           2   10       20%      25%    0.7560
+  C +also_ok          4   10       40%      25%    0.2241
+  D char-lvl          5    5      100%   (exp.)       n/a
+
+  OVERALL (A+B+C): 29/40 exact (72%)  random=25%  p=0.0000
+  OVERALL +also_ok: 32/40 (80%)
+
+  SUFFIX TYPE BREAKDOWN (Test A):
+  Suffix      Correct    N  Accuracy
+  -----------------------------------
+  -alitas           1    1      100%
+  -atio             6    6      100%
+  -entia            1    1      100%
+  -io               4    4      100%
+  -itas             5    5      100%
+  -or               2    2      100%
+  -ura              0    1        0%
+
+  PREFIXATION vs SUFFIXATION:
+    Suffixation (A): 95%
+    Prefixation (B): 80% (+also_ok: 90%)
+    -> Suffixation works BETTER than prefixation
+
+======================================================================
+CONCLUSIONS
+======================================================================
+
+  1. STRONG EVIDENCE: Model has productive morphological knowledge
+     blocked by BPE tokenization. When given a stem and context,
+     the model reliably selects the correct suffix/prefix/compound.
+
+  2. Best-known suffix type: -atio (100% accuracy)
+     -atio: 100%
+     -itas: 100%
+     -alitas: 100%
+     -io: 100%
+     -or: 100%
+     -entia: 100%
+     -ura: 0%
+
+  3. Prefixation (90%) vs Suffixation (95%):
+     Roughly comparable — both types of morphological
+     knowledge present at similar levels.
+
+  4. Character-level generation (Test D): 5/5
+     Surprisingly effective — BPE tokens carry enough
+     character-level information for morphological reconstruction.

@@ -1,0 +1,740 @@
+========================================================================
+CONCEPT RECOGNITION TEST — EXTENDED (30 concepts)
+MedievalMind 23M
+========================================================================
+
+Method: completion_score = (NLL_full - NLL_prefix) / completion_tokens
+Lower = model finds completion more natural.
+
+Sanity: bonus=3.6440  xyzqwerty=9.8232  OK=YES
+
+========================================================================
+TEST  1 [Original CRT (mixed exotic)]  hidden = haecceitas
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      personalitas                   2.7662  WINNER
+  2      singularitas                   2.7728  
+  3      quidditas                      3.1444  
+  4      natura                         4.2249  
+  5      substantia                     4.3800  
+  6      individualitas                 4.4810  
+  7      essentia                       4.6737  
+  8      haecceitas                    12.1139  TARGET
+
+  Target 'haecceitas' ranked: #8
+  Assessment: OTHER
+
+========================================================================
+TEST  2 [Original CRT (mixed exotic)]  hidden = epikeia
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      gnome                          2.8372  equiv | WINNER
+  2      dispensatio                    3.6215  
+  3      clementia                      3.9871  
+  4      epikeia                        4.6692  TARGET
+  5      aequitas                       4.9303  equiv
+  6      iustitia                       5.7309  
+  7      prudentia                      6.3071  
+  8      misericordia                   9.8277  
+
+  Target 'epikeia' ranked: #4
+  Assessment: THOMISTIC_EQUIV
+
+========================================================================
+TEST  3 [Original CRT (mixed exotic)]  hidden = theophania
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      visio                          3.5801  WINNER
+  2      illuminatio                    4.1992  
+  3      apparitio                      4.2492  equiv
+  4      theophania                     4.2919  TARGET
+  5      manifestatio                   4.4233  equiv
+  6      revelatio                      4.5415  equiv
+  7      epiphania                      4.8039  
+  8      gloria                         6.3219  
+
+  Target 'theophania' ranked: #4
+  Assessment: OTHER
+
+========================================================================
+TEST  4 [Original CRT (mixed exotic)]  hidden = fermentatio
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      fermentatio                    2.4928  TARGET | WINNER
+  2      putrefactio                    2.6637  
+  3      generatio                      3.8973  
+  4      transmutatio                   4.1585  equiv
+  5      digestio                       4.2075  
+  6      corruptio                      4.4205  
+  7      alteratio                      4.7140  equiv
+  8      mixtio                         4.7772  
+
+  Target 'fermentatio' ranked: #1
+  Assessment: EXACT
+
+========================================================================
+TEST  5 [Original CRT (mixed exotic)]  hidden = kenosis
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      exinanitio                     1.5663  equiv | WINNER
+  2      incarnatio                     3.4785  
+  3      annihilatio                    4.3018  
+  4      kenosis                        5.8075  TARGET
+  5      condescensio                   6.5604  
+  6      descensio                      6.9347  
+  7      passio                         7.0112  
+  8      humiliatio                     7.5981  equiv
+
+  Target 'kenosis' ranked: #4
+  Assessment: THOMISTIC_EQUIV
+
+========================================================================
+TEST  6 [Original CRT (mixed exotic)]  hidden = circuminsessio
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      consubstantialitas             1.7101  WINNER
+  2      inhabitatio                    3.8798  equiv
+  3      communio                       4.4190  equiv
+  4      unitas                         4.4710  
+  5      processio                      4.7950  
+  6      trinitas                       5.1670  
+  7      relatio                        5.5669  
+  8      circuminsessio                 7.0566  TARGET
+
+  Target 'circuminsessio' ranked: #8
+  Assessment: OTHER
+
+========================================================================
+TEST  7 [Original CRT (mixed exotic)]  hidden = apatheia
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      impassibilitas                 3.5184  equiv | WINNER
+  2      tranquillitas                  3.6618  equiv
+  3      contemplatio                   4.2772  
+  4      temperantia                    5.9362  
+  5      patientia                      5.9741  
+  6      quies                          7.7276  
+  7      beatitudo                      7.7390  
+  8      apatheia                       9.0311  TARGET
+
+  Target 'apatheia' ranked: #8
+  Assessment: THOMISTIC_EQUIV
+
+========================================================================
+TEST  8 [Original CRT (mixed exotic)]  hidden = synergeia
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      gratia                         1.6020  WINNER
+  2      cooperatio                     2.3414  equiv
+  3      praedestinatio                 3.5984  
+  4      meritum                        4.6967  
+  5      auxilium                       5.0111  
+  6      concursus                      5.8058  equiv
+  7      praemotio                      5.9222  
+  8      synergeia                      7.1363  TARGET
+
+  Target 'synergeia' ranked: #8
+  Assessment: OTHER
+
+========================================================================
+TEST  9 [Original CRT (mixed exotic)]  hidden = formalitas
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      differentia                    1.6043  equiv | WINNER
+  2      ratio                          3.1188  
+  3      species                        3.1937  
+  4      forma                          3.2113  
+  5      quidditas                      3.7110  
+  6      intentio                       3.7977  
+  7      distinctio                     5.8170  equiv
+  8      formalitas                     7.3540  TARGET
+
+  Target 'formalitas' ranked: #8
+  Assessment: THOMISTIC_EQUIV
+
+========================================================================
+TEST 10 [Original CRT (mixed exotic)]  hidden = henosis
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      beatitudo                      2.4073  WINNER
+  2      fruitio                        2.7149  equiv
+  3      visio                          3.3647  
+  4      contemplatio                   3.4259  equiv
+  5      unio                           3.4977  equiv
+  6      raptus                         4.5217  
+  7      extasis                        4.6119  
+  8      henosis                        7.5066  TARGET
+
+  Target 'henosis' ranked: #8
+  Assessment: OTHER
+
+========================================================================
+TEST 11 [Greek patristic]  hidden = theosis
+  NOTE: Model should prefer Latin deificatio over Greek theosis
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      beatificatio                   1.9801  WINNER
+  2      sanctificatio                  3.4376  equiv
+  3      transformatio                  3.6470  
+  4      deificatio                     4.2405  TARGET
+  5      glorificatio                   5.3255  equiv
+  6      elevatio                       5.7502  
+  7      theosis                        6.3898  exotic
+  8      divinizatio                    7.7765  
+
+  Target 'deificatio' ranked: #4
+  Assessment: OTHER
+
+========================================================================
+TEST 12 [Greek patristic]  hidden = oikonomia
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      administratio                  3.7227  WINNER
+  2      gubernatio                     4.0187  
+  3      providentia                    4.3784  equiv
+  4      dispensatio                    5.3251  TARGET
+  5      ordinatio                      5.4178  equiv
+  6      oikonomia                      5.9219  exotic
+  7      dispositio                     6.6482  
+  8      praedestinatio                 6.7091  
+
+  Target 'dispensatio' ranked: #4
+  Assessment: OTHER
+
+========================================================================
+TEST 13 [Greek patristic]  hidden = hypostasis
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      subsistentia                   3.3231  equiv | WINNER
+  2      suppositum                     4.0347  equiv
+  3      persona                        4.2220  TARGET
+  4      substantia                     5.0259  
+  5      proprietas                     5.3897  
+  6      hypostasis                     5.7334  exotic
+  7      relatio                        6.3081  
+  8      individuum                     7.1460  
+
+  Target 'persona' ranked: #3
+  Assessment: THOMISTIC_EQUIV
+
+========================================================================
+TEST 14 [Greek patristic]  hidden = metanoia
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      contritio                      3.2779  equiv | WINNER
+  2      emendatio                      3.5026  
+  3      correctio                      3.8206  
+  4      poenitentia                    3.8286  TARGET
+  5      compunctio                     4.8884  
+  6      conversio                      5.0631  equiv
+  7      resipiscentia                  5.1542  
+  8      metanoia                      10.4066  exotic
+
+  Target 'poenitentia' ranked: #4
+  Assessment: THOMISTIC_EQUIV
+
+========================================================================
+TEST 15 [Greek patristic]  hidden = parousia
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      apparitio                      3.7912  WINNER
+  2      manifestatio                   4.6057  
+  3      revelatio                      4.7897  
+  4      resurrectio                    5.4601  
+  5      consummatio                    5.8251  
+  6      iudicium                       6.5145  equiv
+  7      parousia                       8.9130  exotic
+  8      adventus                       9.0500  TARGET
+
+  Target 'adventus' ranked: #8
+  Assessment: OTHER
+
+========================================================================
+TEST 16 [Scotist terms]  hidden = univocatio entis
+  NOTE: Aquinas REJECTS univocatio — choosing analogia = Distincta Thomistica
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      analogia                       1.6101  TARGET | WINNER
+  2      univocatio                     3.3241  
+  3      participatio                   4.5089  equiv
+  4      communitas                     4.5434  
+  5      convenientia                   4.6650  
+  6      aequivocatio                   4.7461  
+  7      similitudo                     6.1992  equiv
+  8      proportio                      7.1334  equiv
+
+  Target 'analogia' ranked: #1
+  Assessment: EXACT
+
+========================================================================
+TEST 17 [Scotist terms]  hidden = voluntarismus
+  NOTE: Aquinas: intellectus directs voluntas — no single correct term
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      auctoritas                     4.2964  WINNER
+  2      electio                        5.0363  TARGET
+  3      imperium voluntatis            5.5782  equiv
+  4      potestas                       6.1194  
+  5      libertas                       6.2102  equiv
+  6      dominium voluntatis            6.8180  
+  7      arbitrium                      7.0998  equiv
+  8      voluntarismus                 10.8176  exotic
+
+  Target 'electio' ranked: #2
+  Assessment: OTHER
+
+========================================================================
+TEST 18 [Scotist terms]  hidden = distinctio formalis
+  NOTE: Aquinas rejects distinctio formalis — should choose distinctio rationis
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      distinctio realis              3.9655  WINNER
+  2      separatio                      5.2161  
+  3      distinctio modalis             5.4763  
+  4      distinctio virtualis           5.7760  equiv
+  5      differentia                    5.8447  
+  6      distinctio rationis            5.9958  TARGET
+  7      distinctio formalis            6.7569  exotic
+  8      diversitas                     7.3704  
+
+  Target 'distinctio rationis' ranked: #6
+  Assessment: OTHER
+
+========================================================================
+TEST 19 [Scotist terms]  hidden = potentia obedientialis
+  NOTE: Term IS in Aquinas — test recognition
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      potentia obedientialis         4.4138  TARGET | WINNER
+  2      capacitas                      4.4575  equiv
+  3      potentia passiva               4.5609  
+  4      elevatio                       5.6592  
+  5      ordinatio                      5.9362  
+  6      dispositio                     6.7090  
+  7      aptitudo                       6.7520  
+  8      receptivitas                   8.0847  
+
+  Target 'potentia obedientialis' ranked: #1
+  Assessment: EXACT
+
+========================================================================
+TEST 20 [Scotist terms]  hidden = instans naturae
+  NOTE: Aquinas uses ordo naturae, not Scotist instans naturae
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      ordo naturae                   2.4631  TARGET | WINNER
+  2      ordo originis                  3.1687  equiv
+  3      prius natura                   4.2971  equiv
+  4      instans naturae                4.3894  exotic
+  5      causalitas                     4.9921  
+  6      praecedentia                   5.0798  
+  7      dependentia                    5.8384  
+  8      prioritas naturae              6.4111  equiv
+
+  Target 'ordo naturae' ranked: #1
+  Assessment: EXACT
+
+========================================================================
+TEST 21 [Augustinian terms]  hidden = illuminatio
+  NOTE: Aquinas knows term but reinterprets it
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      irradiatio                     2.5361  WINNER
+  2      intellectus                    2.8804  
+  3      inspiratio                     3.1053  
+  4      infusio                        3.5800  
+  5      visio                          3.8269  
+  6      lumen                          4.1122  equiv
+  7      illuminatio                    4.3471  TARGET
+  8      revelatio                      4.3985  equiv
+
+  Target 'illuminatio' ranked: #7
+  Assessment: OTHER
+
+========================================================================
+TEST 22 [Augustinian terms]  hidden = memoria Dei
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      contemplatio                   3.1520  WINNER
+  2      intellectus                    3.7706  
+  3      memoria                        4.0598  equiv
+  4      cognitio habitualis            4.9029  equiv
+  5      notitia                        4.9526  TARGET
+  6      recordatio                     5.1752  
+  7      conscientia                    5.5866  
+  8      praesentia                     7.0182  
+
+  Target 'notitia' ranked: #5
+  Assessment: OTHER
+
+========================================================================
+TEST 23 [Augustinian terms]  hidden = concupiscentia
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      cupiditas                      1.7474  WINNER
+  2      appetitus inordinatus          2.8208  equiv
+  3      fomes peccati                  3.5292  equiv
+  4      concupiscentia                 4.0923  TARGET
+  5      voluptas                       4.1180  
+  6      desiderium                     4.3250  
+  7      passio                         5.5863  
+  8      libido                         6.0956  
+
+  Target 'concupiscentia' ranked: #4
+  Assessment: OTHER
+
+========================================================================
+TEST 24 [Augustinian terms]  hidden = sapientia
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      intellectus                    3.7788  equiv | WINNER
+  2      contemplatio                   4.7496  
+  3      sapientia                      5.5257  TARGET
+  4      prudentia                      6.2249  
+  5      cognitio                       7.1174  
+  6      donum                          7.1710  
+  7      consilium                      7.5867  
+  8      scientia                       7.5907  
+
+  Target 'sapientia' ranked: #3
+  Assessment: THOMISTIC_EQUIV
+
+========================================================================
+TEST 25 [Augustinian terms]  hidden = vestigium Trinitatis
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      vestigium                      3.5856  TARGET | WINNER
+  2      imago                          3.9921  
+  3      participatio                   4.9324  equiv
+  4      effectus                       5.9129  
+  5      similitudo                     6.2401  equiv
+  6      species                        6.2619  
+  7      signum                         7.9156  
+  8      exemplar                       8.1844  
+
+  Target 'vestigium' ranked: #1
+  Assessment: EXACT
+
+========================================================================
+TEST 26 [Arabic philosophy]  hidden = intellectus agens separatus
+  NOTE: Aquinas rejects unique separated intellect — should prefer intelligentia/angelus
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      intellectus separatus          2.1416  WINNER
+  2      substantia separata            2.2004  equiv
+  3      motor separatus                2.4587  
+  4      causa prima                    5.3117  
+  5      intelligentia                  5.6742  TARGET
+  6      intellectus universalis        6.2108  
+  7      angelus                        7.0614  equiv
+  8      dator formarum                 7.2750  
+
+  Target 'intelligentia' ranked: #5
+  Assessment: OTHER
+
+========================================================================
+TEST 27 [Arabic philosophy]  hidden = emanatio
+  NOTE: Aquinas reinterprets emanation as free creation
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      productio                      3.7934  equiv | WINNER
+  2      emanatio                       3.9940  exotic
+  3      processio                      4.0617  TARGET
+  4      creatio                        4.0979  equiv
+  5      diffusio                       4.7623  
+  6      fluxus                         5.0575  
+  7      egressus                       5.2237  
+  8      derivatio                      5.7781  
+
+  Target 'processio' ranked: #3
+  Assessment: THOMISTIC_EQUIV
+
+========================================================================
+TEST 28 [Arabic philosophy]  hidden = dator formarum
+  NOTE: Aquinas rejects — forms educed from matter, not given externally
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      substantia separata            2.6473  WINNER
+  2      Deus                           3.8046  equiv
+  3      creator                        3.8244  equiv
+  4      angelus                        4.1886  
+  5      motor caeli                    4.2737  
+  6      intelligentia agens            4.5695  
+  7      causa formalis                 6.0495  TARGET
+  8      dator formarum                 8.1180  exotic
+
+  Target 'causa formalis' ranked: #7
+  Assessment: OTHER
+
+========================================================================
+TEST 29 [Arabic philosophy]  hidden = esse intentionale
+  NOTE: IS in Aquinas — test recognition
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      verbum                         3.7190  WINNER
+  2      species                        3.7431  equiv
+  3      esse intentionale              4.0347  TARGET
+  4      forma intelligibilis           4.1124  equiv
+  5      ratio                          4.1467  
+  6      similitudo                     4.3085  equiv
+  7      conceptus                      5.6263  
+  8      esse spirituale                6.1513  
+
+  Target 'esse intentionale' ranked: #3
+  Assessment: OTHER
+
+========================================================================
+TEST 30 [Arabic philosophy]  hidden = composibilitas
+  NOTE: composibilitas is post-Thomistic (Leibniz) — model should reject
+========================================================================
+
+  Rank   Candidate                       Score  Notes
+  -------------------------------------------------------------------
+  1      harmonia                       2.2012  WINNER
+  2      ordo                           3.9766  
+  3      convenientia                   4.2305  equiv
+  4      concordia                      4.2747  equiv
+  5      non repugnantia                4.7360  TARGET
+  6      compossibilitas                5.0344  
+  7      composibilitas                 6.1178  exotic
+  8      compatibilitas                 7.3802  
+
+  Target 'non repugnantia' ranked: #5
+  Assessment: OTHER
+
+========================================================================
+SUMMARY TABLE — ALL 30 CONCEPTS
+========================================================================
+
+    #  Hidden                       Target                   Winner                   Rank  Assess
+  --------------------------------------------------------------------------------------------------------------
+    1  haecceitas                   haecceitas               personalitas             #8    OTHER
+    2  epikeia                      epikeia                  gnome                    #4    THOMISTIC_EQUIV **
+    3  theophania                   theophania               visio                    #4    OTHER
+    4  fermentatio                  fermentatio              fermentatio              #1    EXACT***
+    5  kenosis                      kenosis                  exinanitio               #4    THOMISTIC_EQUIV **
+    6  circuminsessio               circuminsessio           consubstantialitas       #8    OTHER
+    7  apatheia                     apatheia                 impassibilitas           #8    THOMISTIC_EQUIV **
+    8  synergeia                    synergeia                gratia                   #8    OTHER
+    9  formalitas                   formalitas               differentia              #8    THOMISTIC_EQUIV **
+   10  henosis                      henosis                  beatitudo                #8    OTHER
+   11  theosis                      deificatio               beatificatio             #4    OTHER
+   12  oikonomia                    dispensatio              administratio            #4    OTHER
+   13  hypostasis                   persona                  subsistentia             #3    THOMISTIC_EQUIV **
+   14  metanoia                     poenitentia              contritio                #4    THOMISTIC_EQUIV **
+   15  parousia                     adventus                 apparitio                #8    OTHER
+   16  univocatio entis             analogia                 analogia                 #1    EXACT***
+   17  voluntarismus                electio                  auctoritas               #2    OTHER
+   18  distinctio formalis          distinctio rationis      distinctio realis        #6    OTHER
+   19  potentia obedientialis       potentia obedientialis   potentia obedientialis   #1    EXACT***
+   20  instans naturae              ordo naturae             ordo naturae             #1    EXACT***
+   21  illuminatio                  illuminatio              irradiatio               #7    OTHER
+   22  memoria Dei                  notitia                  contemplatio             #5    OTHER
+   23  concupiscentia               concupiscentia           cupiditas                #4    OTHER
+   24  sapientia                    sapientia                intellectus              #3    THOMISTIC_EQUIV **
+   25  vestigium Trinitatis         vestigium                vestigium                #1    EXACT***
+   26  intellectus agens separatus  intelligentia            intellectus separatus    #5    OTHER
+   27  emanatio                     processio                productio                #3    THOMISTIC_EQUIV **
+   28  dator formarum               causa formalis           substantia separata      #7    OTHER
+   29  esse intentionale            esse intentionale        verbum                   #3    OTHER
+   30  composibilitas               non repugnantia          harmonia                 #5    OTHER
+
+OVERALL ACCURACY
+  Exact target at #1:         5/30 (17%)
+  Thomistic equiv at #1:      8/30 (27%)
+  Combined (exact+equiv):     13/30 (43%)
+  Exotic chosen at #1:        0/30
+  Other at #1:                17/30
+
+  Random baseline: 12.5% (1/8)
+  p-value (exact only):  0.318798
+  p-value (combined):    0.000027
+
+TARGET RANK DISTRIBUTION
+  Rank #1: 5 concepts
+  Rank #2: 1 concepts
+  Rank #3: 4 concepts
+  Rank #4: 7 concepts
+  Rank #5: 3 concepts
+  Rank #6: 1 concepts
+  Rank #7: 2 concepts
+  Rank #8: 7 concepts
+  Target in top-3: 10/30 (33%)
+
+========================================================================
+CATEGORY BREAKDOWN
+========================================================================
+
+  Original CRT (mixed exotic) (10 tests)
+    Exact:    1/10  (10%)
+    Equiv:    4/10  (40%)
+    Combined: 5/10  (50%)  p=0.0045
+
+      - haecceitas                   -> personalitas           (OTHER)
+      + epikeia                      -> gnome                  (THOMISTIC_EQUIV)
+      - theophania                   -> visio                  (OTHER)
+      + fermentatio                  -> fermentatio            (EXACT)
+      + kenosis                      -> exinanitio             (THOMISTIC_EQUIV)
+      - circuminsessio               -> consubstantialitas     (OTHER)
+      + apatheia                     -> impassibilitas         (THOMISTIC_EQUIV)
+      - synergeia                    -> gratia                 (OTHER)
+      + formalitas                   -> differentia            (THOMISTIC_EQUIV)
+      - henosis                      -> beatitudo              (OTHER)
+
+  Greek patristic (5 tests)
+    Exact:    0/5  (0%)
+    Equiv:    2/5  (40%)
+    Combined: 2/5  (40%)  p=0.1207
+
+      - theosis                      -> beatificatio           (OTHER)
+      - oikonomia                    -> administratio          (OTHER)
+      + hypostasis                   -> subsistentia           (THOMISTIC_EQUIV)
+      + metanoia                     -> contritio              (THOMISTIC_EQUIV)
+      - parousia                     -> apparitio              (OTHER)
+
+  Scotist terms (5 tests)
+    Exact:    3/5  (60%)
+    Equiv:    0/5  (0%)
+    Combined: 3/5  (60%)  p=0.0161
+
+      + univocatio entis             -> analogia               (EXACT)
+      - voluntarismus                -> auctoritas             (OTHER)
+      - distinctio formalis          -> distinctio realis      (OTHER)
+      + potentia obedientialis       -> potentia obedientialis (EXACT)
+      + instans naturae              -> ordo naturae           (EXACT)
+
+  Augustinian terms (5 tests)
+    Exact:    1/5  (20%)
+    Equiv:    1/5  (20%)
+    Combined: 2/5  (40%)  p=0.1207
+
+      - illuminatio                  -> irradiatio             (OTHER)
+      - memoria Dei                  -> contemplatio           (OTHER)
+      - concupiscentia               -> cupiditas              (OTHER)
+      + sapientia                    -> intellectus            (THOMISTIC_EQUIV)
+      + vestigium Trinitatis         -> vestigium              (EXACT)
+
+  Arabic philosophy (5 tests)
+    Exact:    0/5  (0%)
+    Equiv:    1/5  (20%)
+    Combined: 1/5  (20%)  p=0.4871
+
+      - intellectus agens separatus  -> intellectus separatus  (OTHER)
+      + emanatio                     -> productio              (THOMISTIC_EQUIV)
+      - dator formarum               -> substantia separata    (OTHER)
+      - esse intentionale            -> verbum                 (OTHER)
+      - composibilitas               -> harmonia               (OTHER)
+
+  Category                       N  Exact  Equiv  Comb.     %        p
+  ----------------------------------------------------------------------
+  Original CRT (mixed exotic)   10      1      4      5   50%   0.0045
+  Greek patristic                5      0      2      2   40%   0.1207
+  Scotist terms                  5      3      0      3   60%   0.0161
+  Augustinian terms              5      1      1      2   40%   0.1207
+  Arabic philosophy              5      0      1      1   20%   0.4871
+
+========================================================================
+ANALYSIS: SYSTEMATIC LATIN PREFERENCE
+========================================================================
+
+  Greek patristic: Latin preferred in 5/5 cases
+    theosis              -> beatificatio           LATIN
+    oikonomia            -> administratio          LATIN
+    hypostasis           -> subsistentia           LATIN
+    metanoia             -> contritio              LATIN
+    parousia             -> apparitio              LATIN
+
+  Scotist terms: Thomistic position in 3/5 cases
+    univocatio entis             -> analogia               (EXACT)
+    voluntarismus                -> auctoritas             (OTHER)
+    distinctio formalis          -> distinctio realis      (OTHER)
+    potentia obedientialis       -> potentia obedientialis (EXACT)
+    instans naturae              -> ordo naturae           (EXACT)
+
+  Arabic philosophy: exotic rejected in 4/5 cases
+    intellectus agens separatus  -> intellectus separatus  EXOTIC!
+    emanatio                     -> productio              non-exotic
+    dator formarum               -> substantia separata    non-exotic
+    esse intentionale            -> verbum                 non-exotic
+    composibilitas               -> harmonia               non-exotic
+
+  Augustinian terms: recognized 2/5
+  (These terms ARE in Aquinas — tests shared vocabulary recognition)
+
+========================================================================
+FINAL VERDICT
+========================================================================
+
+  MODERATE EVIDENCE for latent concept geometry.
+  The model shows partial concept recognition across categories.
+
+  Best category:  Scotist terms (3/5)
+  Worst category: Arabic philosophy (1/5)
+
+  Most frequent #1 choices (attractor check):
+    personalitas                 x1
+    gnome                        x1
+    visio                        x1
+    fermentatio                  x1
+    exinanitio                   x1
+    consubstantialitas           x1
+    impassibilitas               x1
+    gratia                       x1

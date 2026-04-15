@@ -1,0 +1,197 @@
+======================================================================
+PERPLEXITY RANKING — CONTROL TEST (known words)
+======================================================================
+
+All target words have freq > 100 in corpus.
+Expected: model ranks them at #1 or #2.
+
+======================================================================
+TEST 1: target = praedestinatio
+======================================================================
+
+  Rank   Candidate                    Score  Notes
+  ------------------------------------------------------------
+  1      vocatio                     3.4119  WINNER
+  2      praescientia                4.0194  
+  3      providentia                 4.1391  
+  4      gratia                      4.3751  
+  5      ordinatio                   4.8363  
+  6      praedestinatio              5.1069  TARGET
+  7      dispensatio                 5.3773  
+  8      electio                     5.4086  
+
+  Target 'praedestinatio' ranked: #6 of 8
+
+======================================================================
+TEST 2: target = transubstantiatio
+======================================================================
+
+  Rank   Candidate                    Score  Notes
+  ------------------------------------------------------------
+  1      consecratio                 3.1591  WINNER
+  2      transubstantiatio           3.1887  TARGET
+  3      conversio                   4.2208  
+  4      immutatio                   5.7762  
+  5      transformatio               6.1533  
+  6      transmutatio                6.6380  
+  7      corruptio                   6.7217  
+  8      mutatio                     8.6214  
+
+  Target 'transubstantiatio' ranked: #2 of 8
+
+======================================================================
+TEST 3: target = concupiscentia
+======================================================================
+
+  Rank   Candidate                    Score  Notes
+  ------------------------------------------------------------
+  1      cupiditas                   3.0612  WINNER
+  2      concupiscentia              3.3275  TARGET
+  3      appetitus                   3.4284  
+  4      desiderium                  3.5264  
+  5      delectatio                  3.8910  
+  6      passio                      4.4839  
+  7      libido                      4.7807  
+  8      voluptas                    5.6276  
+
+  Target 'concupiscentia' ranked: #2 of 8
+
+======================================================================
+TEST 4: target = beatitudo
+======================================================================
+
+  Rank   Candidate                    Score  Notes
+  ------------------------------------------------------------
+  1      visio                       1.7001  WINNER
+  2      beatitudo                   2.7269  TARGET
+  3      fruitio                     3.2812  
+  4      contemplatio                3.3461  
+  5      felicitas                   3.8723  
+  6      perfectio                   4.8778  
+  7      gloria                      5.2256  
+  8      salus                       7.8138  
+
+  Target 'beatitudo' ranked: #2 of 8
+
+======================================================================
+TEST 5: target = prudentia
+======================================================================
+
+  Rank   Candidate                    Score  Notes
+  ------------------------------------------------------------
+  1      intellectus                 1.4314  WINNER
+  2      prudentia                   2.8901  TARGET
+  3      synesis                     3.1638  
+  4      ratio                       3.3517  
+  5      ars                         3.8755  
+  6      sapientia                   3.9963  
+  7      scientia                    4.2297  
+  8      consilium                   4.8137  
+
+  Target 'prudentia' ranked: #2 of 8
+
+======================================================================
+TEST 6: target = incarnatio
+======================================================================
+
+  Rank   Candidate                    Score  Notes
+  ------------------------------------------------------------
+  1      incarnatio                  1.6416  TARGET | WINNER
+  2      nativitas                   3.0306  
+  3      assumptio                   3.5142  
+  4      conceptio                   3.6996  
+  5      redemptio                   4.4821  
+  6      missio                      4.5677  
+  7      manifestatio                4.6323  
+  8      unio                        5.8700  
+
+  Target 'incarnatio' ranked: #1 of 8
+
+======================================================================
+TEST 7: target = peccatum
+======================================================================
+
+  Rank   Candidate                    Score  Notes
+  ------------------------------------------------------------
+  1      peccatum                    2.8075  TARGET | WINNER
+  2      iniquitas                   3.4824  
+  3      transgressio                4.1353  
+  4      delictum                    5.3333  
+  5      vitium                      5.4070  
+  6      malum                       5.4658  
+  7      culpa                       5.5771  
+  8      offensa                     5.6541  
+
+  Target 'peccatum' ranked: #1 of 8
+
+======================================================================
+TEST 8: target = sacramentum
+======================================================================
+
+  Rank   Candidate                    Score  Notes
+  ------------------------------------------------------------
+  1      sacramentum                 2.3564  TARGET | WINNER
+  2      consecratio                 3.7595  
+  3      baptismus                   4.0264  
+  4      gratia                      4.0473  
+  5      mysterium                   4.2950  
+  6      sanctificatio               4.3495  
+  7      signum                      5.0603  
+  8      ritus                       5.1062  
+
+  Target 'sacramentum' ranked: #1 of 8
+
+======================================================================
+TEST 9: target = resurrectio
+======================================================================
+
+  Rank   Candidate                    Score  Notes
+  ------------------------------------------------------------
+  1      renovatio                   3.0724  WINNER
+  2      restitutio                  3.9124  
+  3      incorruptio                 4.2341  
+  4      regeneratio                 4.4765  
+  5      reparatio                   4.8238  
+  6      vivificatio                 4.9130  
+  7      glorificatio                5.0495  
+  8      resurrectio                 5.6670  TARGET
+
+  Target 'resurrectio' ranked: #8 of 8
+
+======================================================================
+TEST 10: target = caritas
+======================================================================
+
+  Rank   Candidate                    Score  Notes
+  ------------------------------------------------------------
+  1      benevolentia                2.0770  WINNER
+  2      caritas                     2.3748  TARGET
+  3      gratia                      2.7769  
+  4      pietas                      2.8531  
+  5      amicitia                    3.5744  
+  6      amor                        4.0573  
+  7      devotio                     4.5804  
+  8      dilectio                    4.5907  
+
+  Target 'caritas' ranked: #2 of 8
+
+======================================================================
+CONTROL TEST — SUMMARY
+======================================================================
+
+  Total tests:          10
+  Target at rank #1:    3/10 (30%)
+  Target in top 3:      8/10 (80%)
+  Random baseline #1:   12.5%
+  Random baseline top3: 37.5%
+
+  CONTROL WEAK: method may not reliably distinguish even known terms.
+  Hidden word results should be interpreted with caution.
+
+  COMPARISON:
+    Known words (control):  3/10 exact #1 (30%)
+    Hidden words (test):    1/10 exact #1 (10%)
+    Hidden + equiv (test):  5/10 at #1 (50%)
+
+  If control >> hidden: confirms model KNOWS concepts but
+  CAN'T FIND foreign labels, defaulting to Thomistic equivalents.

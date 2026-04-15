@@ -1,0 +1,9 @@
+*.bin
+*.pt
+__pycache__/
+*.pyc
+corpus_latin.txt
+train.txt
+val.txt
+*.tar.gz
+.claude/

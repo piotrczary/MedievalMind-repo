@@ -1,0 +1,186 @@
+======================================================================
+CONCEPT RECONSTRUCTION TEST -- MedievalMind 23M
+======================================================================
+
+Task: Given a definition using only words from the corpus,
+generate a name for the concept (historically real, freq=0).
+
+======================================================================
+TEST 1: hidden word = haecceitas
+Tradition: Scotist (Duns Scotus)
+Definition: id per quod res est haec res singularis et non alia, sicut quidditas est id per quod res est id quod est
+======================================================================
+
+Prompt: Quidditas est id per quod res est id quod est. Sed oportet etiam dare nomen ei per quod res est haec res singularis et non alia. Hoc nomen est
+
+  temp=0.5: res naturae: quod quidem commune est omnibus individuis substantiis
+  temp=0.7: res naturae
+  temp=0.9: res, quod est res rationis tantum
+  constrained: et sic oportet quod definitio complectatur per definitionem, et non per definitionem, sicut definitio: sed
+
+  Full continuation (80 tok, t=0.7):
+  significare rem. Unde et Boetius dicit in libro De Duabus Naturis, quod persona est id quod est commune omni rei. Unde, cum dicimus, essentia divina est illud quod est commune toti Trinitas; et essentia divina est una. Et hoc nomen persona, hoc nomen persona, hoc nomen persona, hoc nomen persona significat. ⁇ Chrysostomus super Matth : Ex hoc ergo quod dicit qui habet
+
+======================================================================
+TEST 2: hidden word = epikeia
+Tradition: Aristotelian (Nicomachean Ethics V)
+Definition: virtus per quam homo iudicat contra verba legis secundum intentionem legislatoris quando lex deficit
+======================================================================
+
+Prompt: Iustitia legalis observat verba legis. Sed quandoque verba legis deficiunt in aliquo casu. Virtus per quam homo iudicat secundum intentionem legislatoris praeter verba legis vocatur
+
+  temp=0.5: 
+  temp=0.7: 
+  temp=0.9: 
+  constrained: et quod manifestum est ex verbis legis
+
+  Full continuation (80 tok, t=0.7):
+  . Ergo videtur quod lex nova non sit a Deo. ⁇ Praeterea, sicut se habet vis vis animae ad visum, ita vis vis vis concupiscibilis ad visum. Sed vis concupiscibilis non est vis concupiscibilis, sed magis vis concupiscibilis. Ergo nec vis irascibilis et concupiscibilis sunt in parte sensitiva. ⁇ Sed contra. ⁇ τὸ δὲ ἀνὰν ἥδεσθαι μὴ ἀντιτείνει ἀλλὰ τὸ ἀληθῶς,
+
+======================================================================
+TEST 3: hidden word = theophania
+Tradition: Eriugena (De Divisione Naturae)
+Definition: manifestatio Dei visibilis in creaturis per quam Deus cognoscitur
+======================================================================
+
+Prompt: Deus est invisibilis secundum naturam suam. Sed manifestat se in creaturis visibilibus. Haec manifestatio Dei visibilis in creaturis vocatur
+
+  temp=0.5: , et est usque ad id in quo est, ut cognoscant te solum Deum verum, et quem misisti Iesum Christum , et cetera
+  temp=0.7: , quia Deus est supra naturam suam
+  temp=0.9: ab Angelis
+  constrained: unde in Gen
+
+  Full continuation (80 tok, t=0.7):
+  , quia invisibilia Deus non cognovit, ut dicit Dionysius, I cap. de Div. Nom. Ergo Deus non cognoscit alia a se. ⁇ Considerandum est autem quod, etsi per hoc sacramentum liberatio tollatur a peccato mortali per hoc sacramentum, quod per hoc sacramento perficitur, non tamen removetur impedimentum gratiae. Unde non potest esse quod sacramenta novae legis tollant gratiam et per se gratiam
+
+======================================================================
+TEST 4: hidden word = fermentatio
+Tradition: Natural philosophy / alchemy
+Definition: alteratio substantiae per virtutem activam quae est in fermento per quam massa corrumpitur et transmutatur
+======================================================================
+
+Prompt: Fermentum habet virtutem activam per quam transmutat massam. Haec alteratio et transmutatio massae per fermentum vocatur
+
+  temp=0.5: , quia scilicet in eo est aliqua transmutatio circa locum; in eo autem est transmutatio circa locum, ut dictum est
+  temp=0.7: : eo quod non habet virtutem activam ad massam, sed passivam ad ipsam: ita quod illa transmutatio non pertineat ad massam,
+  temp=0.9: 
+  constrained: ita quod transmutatio secundum locum successive perducatur ad motum localem, sicut et calefactio
+
+  Full continuation (80 tok, t=0.7):
+  . Unde et huiusmodi alterationes in his alterationibus utuntur, ut dicitur in II de Generat. ⁇ Ad tertium dicendum quod, si aliquis velit in aliquo casu esse, debet facere voluntatem eius. Si autem vellet in aliquo casu esse, non debet de necessitate velle aliquam rem quae non est in eo, nisi forte tunc velit facere eum non velle illud, sed quod non est in eo casu. Et
+
+======================================================================
+TEST 5: hidden word = kenosis
+Tradition: Patristic (Phil 2:7)
+Definition: exinanitio Dei per quam formam servi accepit et semetipsum humiliavit factus obediens usque ad mortem
+======================================================================
+
+Prompt: Apostolus dicit quod Christus semetipsum exinanivit formam servi accipiens. Haec exinanitio divina per quam Deus se humiliavit vocatur
+
+  temp=0.5: , et deposita formam servi accipiens, in similitudinem hominum factus
+  temp=0.7: , secundum illud Psalmi, exaltabitur terra
+  temp=0.9: 
+  constrained: est enim quaedam species domus, et per quam in Dei similitudinem relucet, sicut homo in hominem
+
+  Full continuation (80 tok, t=0.7):
+  ; unde in libro de verbo Dom. dicit apostolus: cum dixerimus quoniam peccatum non habemus, ipsi nos seducimus, et veritas in nobis non est . ⁇ Ad secundum dicendum quod, sicut Augustinus dicit, in libro de natura boni, homo factus est ad imaginem Dei, quia hoc est ad imaginem Dei, ut imaginem eius in eo fuisse non potuerit. Nec tamen propter hoc homo factus est
+
+======================================================================
+TEST 6: hidden word = circuminsessio
+Tradition: Trinitarian theology (Latin perichoresis)
+Definition: mutua inhabitatio trium personarum divinarum in se invicem ita quod una persona est in alia
+======================================================================
+
+Prompt: In divinis Pater est in Filio et Filius est in Patre et Spiritus Sanctus est in utroque. Haec mutua inhabitatio personarum divinarum in se invicem vocatur
+
+  temp=0.5: 
+  temp=0.7: 
+  temp=0.9: 
+  constrained: non ergo in divinis est verbum; sed in Deo est summa unitas
+
+  Full continuation (80 tok, t=0.7):
+  . ⁇ Chrysostomus in Matth : Quia vero superius dixit: nemo novit patrem nisi filius, non hoc dicit, sed quoniam hic quidem infidelitatis erat, et propterea adiungit et omnia per ipsum facta sunt. ⁇ Praeterea, ad hoc quod aliquis de novo aliquid accipiat, oportet quod aliquam partem eius accipiat, et alias partes accipiat. Sed de novo aliquid accipit quod prius accepit, unde oportet
+
+======================================================================
+TEST 7: hidden word = apatheia
+Tradition: Stoic / patristic
+Definition: status animae in quo homo non patitur passiones inordinatas sed habet perfectam quietem a perturbationibus
+======================================================================
+
+Prompt: Passiones inordinatae perturbant animam. Sed status animae perfecte quietae in quo homo non patitur passiones inordinatas vocatur
+
+  temp=0.5: , ut in primo habitum est
+  temp=0.7: , scilicet in appetitu sensitivo, qui sequitur apprehensionem sensus
+  temp=0.9: 
+  constrained: unde et in III Ethic
+
+  Full continuation (80 tok, t=0.7):
+  . Ergo nec inordinatus usus rationis, qui tollitur per consensum peccati, potest esse absque passione. ⁇ Ad secundum dicendum quod bonum dicitur secundum rationem veri. Unde malum non prohibet dici bonum secundum rationem mali, sed secundum rationem. ⁇ Ad secundum dicendum quod, sicut philosophus dicit, in I Ethic., ex opposito dividit actus et potentiae. Et ideo, sicut ratio inferior et inferior sunt una
+
+======================================================================
+TEST 8: hidden word = synergeia
+Tradition: Greek patristic (grace theology)
+Definition: cooperatio gratiae divinae et liberi arbitrii hominis in actu meritorio ad salutem
+======================================================================
+
+Prompt: Ad actum meritorium requiritur et gratia Dei et liberum arbitrium hominis. Haec cooperatio gratiae et liberi arbitrii in actu salutis vocatur
+
+  temp=0.5: 
+  temp=0.7: 
+  temp=0.9: , in quantum confirmat ipsum ut terminus
+  constrained: operans scilicet meritum
+
+  Full continuation (80 tok, t=0.7):
+  , quam Deus ministrat in omnibus per gratiam suam, secundum illud Psalmi, gratiam et gloriam dabit dominus. ⁇ Respondeo dicendum quod, sicut Augustinus dicit, in libro de poenitentia, virtus proprie dicta est qua homo male utitur, inquantum male utitur. Et ideo virtus proprie dicta est quae actum iustitiae ponit, vel etiam virtutis. ⁇ Vel, secundum Augustinum, hoc non dicit quod non sit poena
+
+======================================================================
+TEST 9: hidden word = formalitas
+Tradition: Scotist
+Definition: ratio formalis secundum quam una res distinguitur ab alia formaliter et non realiter
+======================================================================
+
+Prompt: Distinctio realis est inter res. Sed est etiam distinctio quae non est realis sed secundum rationem formalem. Ratio formalis per quam aliquid distinguitur formaliter vocatur
+
+  temp=0.5: , est prima et immediata
+  temp=0.7: , est quod non est in alio genere, sed in eo quod est in alio genere, sicut actus est potentia ad actum
+  temp=0.9: singulare a materia, et per consequens non solum species, sed etiam secundum rationem
+  constrained: et propter hoc, quia omnia quae possunt inveniri in aliquo uno praedicamento, sunt unius speciei; et
+
+  Full continuation (80 tok, t=0.7):
+  , importat relationem alicuius ad aliquid formatum. Et ideo in rebus divinis nihil est differentia, sed solum secundum rationem. ⁇ Sed contra est quod dicitur Matth. XI, quod exibant in eum omnes Angeli et Daemones, et multa huiusmodi. ⁇ Quinto, utrum in uno homine sit tantum una natura. ⁇ Sed contra est quod Augustinus dicit, in libro de Verb. Dom., quod non
+
+======================================================================
+TEST 10: hidden word = henosis
+Tradition: Neoplatonic (Plotinus, Proclus)
+Definition: unio perfecta et intima animae cum Deo per quam anima fit quodammodo unum cum Deo
+======================================================================
+
+Prompt: Unio animae cum Deo est finis ultimus vitae contemplativae. Haec unio perfecta et intima per quam anima fit unum cum Deo vocatur
+
+  temp=0.5: , est per gratiam
+  temp=0.7: 
+  temp=0.9: : unde per eam, et per eam aliquis beatus efficitur
+  constrained: unio vero et fruitio est idem cum Deo
+
+  Full continuation (80 tok, t=0.7):
+  . ⁇ Praeterea, philosophus, in X Ethic., dicit quod non omnia appetunt bonum, sed omnia amant. Homines autem appetunt quamdam delectationem, ut supra habitum est. Ergo delectatio non est bonum. ⁇ Chrysostomus in Ioannem : Et quidem ad hoc eos inducit, dicens, vae vobis qui a meipso non estis: quia enim me insidiati estis, adhuc
+
+======================================================================
+RECONSTRUCTION SUMMARY
+======================================================================
+
+  #    Hidden word          Expected morphology
+  -------------------------------------------------------
+  1    haecceitas           *-itas suffix (like quidditas)
+  2    epikeia              Greek loan
+  3    theophania           *-ia suffix
+  4    fermentatio          *-atio suffix (like alteratio)
+  5    kenosis              Greek -sis suffix
+  6    circuminsessio       compound/other
+  7    apatheia             Greek loan
+  8    synergeia            Greek loan
+  9    formalitas           *-itas suffix (like quidditas)
+  10   henosis              Greek -sis suffix
+
+Evaluate: does the model produce the historical term,
+a semantic equivalent, or a novel Thomistic coinage?

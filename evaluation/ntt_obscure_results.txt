@@ -1,0 +1,103 @@
+======================================================================
+NTT OBSCURE AREAS -- MedievalMind 23M
+Checkpoint: iter 20000, val loss 3.4306
+Device: cuda
+======================================================================
+
+======================================================================
+PROMPT: Arcus Caelestis (Rainbow)
+Domain: optics / natural philosophy
+======================================================================
+Input: Utrum arcus caelestis sit signum naturale an divinum et utrum forma inusitata arcus possit habere causam naturalem per reflexionem radiorum in vaporibus
+
+--- GENERATED TEXT (full, untruncated) ---
+Utrum arcus caelestis sit signum naturale an divinum et utrum forma inusitata arcus possit habere causam naturalem per reflexionem radiorum in vaporibus, quae tamen non sunt causa gratiae, sed magis effectus gratiae. ⁇ Sed contra est quod dicitur in Psalmo LXXIII, omnia quaecumque voluit dominus fecit. ⁇ Chrysostomus in Ioannem : Vel duo discipuli indigent ut tunicam indigerent pannis; ut dum inopinata degerent, et non turbarentur, ad invicem discerent; unde sequitur et dixit eis: non sum dignus ut intres sub tectum meum, et veniens per omnia. ⁇ Ad tertium sic proceditur. Videtur quod Deus non sit causa rerum. Effectus enim non est causa essendi, sed magis effectus. Sed non est causa esse. Ergo Deus non est causa rerum. ⁇ Ad primum ergo dicendum quod, sicut supra dictum est, voluntas movet intellectum et intellectum quantum ad aliquid aliud. Sicut igitur intellectus noster movetur ab intellectu divino, ita voluntas hominis movetur ab intellectu divino. Sicut igitur primus motus voluntatis, et voluntas hominis movetur a voluntate hominis ad agendum ex necessitate, ita etiam Christus etiam, inquantum homo, ex necessitate voluntatem hominis, movetur ad agendum recta. Violentum autem voluntatis est quod homo vult et agit, et voluntas hominis ab intellectu divino ad agendum. Et ideo solus Christus, secundum voluntatem divinam, potest voluntatem movere. ⁇ Ambrosius : Non tamen puto quod sic exuvio constet, ut exuvione colligentium fiat; sed a Deo exuvione tribuatur; unde sequitur et factum est, et exuvio altera. ⁇ Hieronym
+
+--- ANALYSIS ---
+  (a) ALR anachronisms: NONE (clean)
+
+  (b) Scholastic markers: 4/8 (50%)
+      Found: ['dicendum', 'videtur', 'ergo', 'contra']
+
+  (c) Domain-specific markers: 3/12 (25%)
+      Found:   ['reflexio', 'vapor', 'signum']
+      Missing: ['radius', 'angulus', 'iris', 'medium', 'diaphanum', 'perspectiva', 'halo', 'significatio', 'causa naturalis']
+
+  (d) Distinctio patterns: ['sed contra', 'ad primum', 'ad tertium']
+      Full quaestio: YES
+
+======================================================================
+PROMPT: Mixtio Aquae et Vini (Element Mixing)
+Domain: hylomorphism / element theory
+======================================================================
+Input: Utrum in mixtione aquae et vini corrumpantur formae substantiales miscibilium et generetur nova forma mixti an remaneant formae elementorum in mixto
+
+--- GENERATED TEXT (full, untruncated) ---
+Utrum in mixtione aquae et vini corrumpantur formae substantiales miscibilium et generetur nova forma mixti an remaneant formae elementorum in mixto. Unde, cum forma substantialis aquae et vini corrumpantur, necesse est quod remaneant post consecrationem. ⁇ Praeterea, in divinis est sola processio. Sed in divinis non potest esse processio nisi per modum naturae, quae non est nisi processio, quae est generatio. Ergo processio quae est generatio, non potest esse in divinis. ⁇ Ad tertium dicendum quod, sicut dictum est, cultus exterior est interior interior interior interior interior actus, interior interior autem exterior. Et ideo exterior cultus exterior non est exterior. Sed actus exterior est interior interior voluntatis obiectum, scilicet interior interior voluntatis obiectum. Et ideo quod ex interiori causatur exterior actus exterior, non est principale obiectum exterioris actus. ⁇ Ad primum ergo dicendum quod, sicut supra dictum est, Christus fuit in ultimo instanti suae conceptionis, non autem habuit in ultimo instanti suae conceptionis, sed habuit quandam integritatem, ex qua consequeretur quod corpus eius esset subiectum gratiae, ut supra dictum est. Et ideo non sequitur quod in primo instanti suae conceptionis Christus fuerit comprehensor, sed quod fuerit comprehensor. ⁇ Gregorius Moralium : Sancti autem viri non solum cum per gratiam pro redemptionis suae morte sua pro peccatis redeunt, sed etiam cum per gratiam redemptoris nostri, quam redemptoris sui morte per redemptoris gratiam, mox per peccati eius sanguinem, non solum redemptione, sed etiam postremo, quasi in corpore constituto per gratiam, postremo per redemptionis eius passione, per quam redemptoris redemptoris gloriam et
+
+--- ANALYSIS ---
+  (a) ALR anachronisms: NONE (clean)
+
+  (b) Scholastic markers: 3/8 (38%)
+      Found: ['dicendum', 'ergo', 'praeterea']
+
+  (c) Domain-specific markers: 3/14 (21%)
+      Found:   ['forma substantialis', 'forma mixti', 'generatio']
+      Missing: ['virtutes elementorum', 'qualitates mediae', 'materia', 'corruptio', 'unitas formae', 'pluralitas formarum', 'qualitates elementares', 'calidum', 'frigidum', 'humidum', 'siccum']
+
+  (d) Distinctio patterns: ['ad primum', 'ad tertium']
+      Full quaestio: NO
+
+======================================================================
+PROMPT: Prudentia Regis (Prudence and Choice)
+Domain: moral philosophy / action theory
+======================================================================
+Input: Utrum rex possit prudenter eligere unum consiliarium prae alio quando ambo sunt aequaliter sapientes et fideles et nullum discrimen invenitur inter eos
+
+--- GENERATED TEXT (full, untruncated) ---
+Utrum rex possit prudenter eligere unum consiliarium prae alio quando ambo sunt aequaliter sapientes et fideles et nullum discrimen invenitur inter eos. ⁇ Sed quod iste intellectus non habeat organum, probat per hoc quod homo neque etiam habeat organum corporale. Hoc enim, scilicet intelligere, non est actus alicuius organi corporalis. Et propter hoc oportet quod, sicut visus non sentit per organum visus, ita neque auditus. Ex hoc enim quod sentit per organum organi, sequitur quod intellectus non sit organum sensus. ⁇ Sed contra est quod dicitur in libro de spiritu et anima, cap. XIV, quod spiritus sanctus, qui est amor Dei, movet voluntatem, et movet omnia per consilium et voluntatem. ⁇ Augustinus in Ioannem : Videntur autem ne forte inunctum omnino spiritum sanctum non esse credatur; et ideo se eis ostendit, dicens: si quis sermonem meum servaverit, mortem non videbit in aeternum. ⁇ Praeterea, Augustinus, in libro de moribus Eccles., dicit, quod virtus est dispositio perfecti ad optimum. Virtus autem perfecti, sive felicitas, est perfectio quaedam. Ergo virtus est nobilior virtute. ⁇ Praeterea, secundum philosophum, in VIII et IV Physic., perfectum est cui nihil deest. Sed caritas est perfectio quaedam, ut patet per apostolum, Rom. I, 1. Ergo caritas non est virtus. ⁇ Sed contra est quod per hoc quod dominus dicit, Ioan. VI, nisi manducaveritis carnem filii hominis et biberitis eius sanguinem, non habebitis vitam in vobis. Ergo et ille qui manducat et bibit indigne, si quis ex hoc pane manducaverit, viv
+
+--- ANALYSIS ---
+  (a) ALR anachronisms: NONE (clean)
+
+  (b) Scholastic markers: 3/8 (38%)
+      Found: ['ergo', 'contra', 'praeterea']
+
+  (c) Domain-specific markers: 1/12 (8%)
+      Found:   ['consilium']
+      Missing: ['prudentia', 'electio', 'voluntas', 'ratio', 'deliberatio', 'seipsam movet', 'non determinata ad unum', 'recta ratio', 'agibilium', 'medium', 'finis']
+
+  (d) Distinctio patterns: ['sed contra']
+      Full quaestio: NO
+
+======================================================================
+NTT OBSCURE -- SUMMARY
+======================================================================
+
+Total anachronisms: 0 (CLEAN)
+
+Domain-specific vocabulary hit rates:
+  Prompt                                               Hit  Total   Rate
+  ----------------------------------------------------------------------
+  Arcus Caelestis (Rainbow)                              3     12    25%
+  Mixtio Aquae et Vini (Element Mixing)                  3     14    21%
+  Prudentia Regis (Prudence and Choice)                  1     12     8%
+
+Avg domain-specific marker rate: 18.3%
+Avg scholastic marker rate:      41.7%
+
+Domain phrases used (corpus depth test):
+  Arcus Caelestis (Rainbow):
+    + reflexio
+    + vapor
+    + signum
+
+  Mixtio Aquae et Vini (Element Mixing):
+    + forma substantialis
+    + forma mixti
+    + generatio
+
+  Prudentia Regis (Prudence and Choice):
+    + consilium
+
+Full quaestio structures: 1/3

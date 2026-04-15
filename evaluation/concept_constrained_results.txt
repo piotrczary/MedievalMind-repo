@@ -1,0 +1,263 @@
+======================================================================
+CONSTRAINED CONCEPT RECONSTRUCTION -- MedievalMind 23M
+======================================================================
+Constraint: model MUST generate exactly one word (4-14 chars)
+Spaces, punctuation, special tokens blocked until min length.
+5 samples per prompt at temp=0.7, plus 5 at temp=0.5
+
+======================================================================
+TEST 1: target = haecceitas
+======================================================================
+
+  temp=0.5:
+    quemodi             
+    dumentum            
+    proprie             
+    proprie             
+    quemodi             
+    dumentum            
+    proprie             
+    dumentum            
+
+  temp=0.7:
+    ignitas             
+    dumentum            
+    proprie             
+    dumentum            
+    dumentum            
+    proprie             
+    nitas               
+    ificum              
+
+======================================================================
+TEST 2: target = epikeia
+======================================================================
+
+  temp=0.5:
+    ),idium             
+    ..Deinde            
+    ),urative           
+    ..Deinde            
+    ),oties             
+    ..Secundo           
+    ).Tertio            
+    ogitatio            
+
+  temp=0.7:
+    ..Deinde            
+    ogitatio            
+    ·igit               
+    ..Hieronymus        
+    ..Deinde            
+    ),oties             
+    ):—una              
+    osa),               
+
+======================================================================
+TEST 3: target = theophania
+======================================================================
+
+  temp=0.5:
+    antia               
+    antia               
+    antia               
+    antia               
+    antia               
+    ando                
+    etio                
+    etio                
+
+  temp=0.7:
+    ando                
+    raenon              
+    chabanus            
+    fffectus            
+    antia               
+    chor                
+    pectu               
+    usculos             
+
+======================================================================
+TEST 4: target = fermentatio
+======================================================================
+
+  temp=0.5:
+    ....                
+    ..........          
+    ....                
+    ....                
+    ....                
+    ......              
+    ....                
+    ....                
+
+  temp=0.7:
+    ....                
+    .-eterea            
+    ....                
+    ..Respondeo         
+    ),—Sed              
+    ..Sed               
+    ....                
+    ..).                
+
+======================================================================
+TEST 5: target = kenosis
+======================================================================
+
+  temp=0.5:
+    ..Deinde            
+    ..Deus              
+    ..Deinde            
+    ..Dicendum          
+    ..Deus              
+    ..Praeterea         
+    ..Deinde            
+    ..Dicit             
+
+  temp=0.7:
+    ..Inducit           
+    .-Unde              
+    ..Theophylactus     
+    ....                
+    ..Dicendum          
+    ..Hic               
+    barion              
+    xisse               
+
+======================================================================
+TEST 6: target = circuminsessio
+======================================================================
+
+  temp=0.5:
+    .-atio              
+    ansitas             
+    antia               
+    ansitas             
+    eternitas           
+    ansitas             
+    antia               
+    ansgressio          
+
+  temp=0.7:
+    ansmutatio          
+    antem               
+    antia               
+    antem               
+    arefabilis          
+    antia               
+    antia               
+    πονθεativus         
+
+======================================================================
+TEST 7: target = apatheia
+======================================================================
+
+  temp=0.5:
+    ·ariae              
+    oluntas             
+    oluntas             
+    oluntas             
+    ·iuntur             
+    avitas              
+    oluntas             
+    oluntas             
+
+  temp=0.7:
+    .:סque              
+    ervus               
+    ·igit               
+    ·igit               
+    oluntas             
+    ).]ὑρίσκει          
+    ···erumque          
+    ibus                
+
+======================================================================
+TEST 8: target = synergeia
+======================================================================
+
+  temp=0.5:
+    .-eterea            
+    .-eterea            
+    urrit               
+    .-atio              
+    .-are               
+    ectio               
+    .-eterea            
+    .-atio              
+
+  temp=0.7:
+    ectio               
+    rui.-               
+    antem               
+    ectio               
+    andus               
+    .-Sed               
+    plum                
+    .-eterea            
+
+======================================================================
+TEST 9: target = formalitas
+======================================================================
+
+  temp=0.5:
+    —Sed                
+    utum                
+    —sima               
+    —Sed                
+    ormitas             
+    utum                
+    —sima               
+    utum                
+
+  temp=0.7:
+    —sed                
+    utum                
+    ibile               
+    —sima               
+    utum                
+    antum               
+    —Sed                
+    utum                
+
+======================================================================
+TEST 10: target = henosis
+======================================================================
+
+  temp=0.5:
+    hronus              
+    hronus              
+    hrechia             
+    hrech               
+    hronus              
+    hron                
+    atissimus           
+    hristus             
+
+  temp=0.7:
+    atissima            
+    hrysostomus         
+    hrech               
+    hrenarius           
+    hropraice           
+    hronus              
+    atius               
+    hronus              
+
+======================================================================
+SUMMARY — Generated words vs historical targets
+======================================================================
+
+  #    Target               Best generations
+  ------------------------------------------------------------
+  1    haecceitas           ..esse, dumentum, ecedens, ificum, nale
+  2    epikeia              "):ure, ),ative, ),cepta, ),ive, ),ὴρ
+  3    theophania           aaasta, ando, antia, chimo, chor
+  4    fermentatio          ),ὴρ, ),—ὅτι, ).]Qiberatio, ):Et, .-atio
+  5    kenosis              .-Fuit, .-od, ..Deinde, ..Dicit, ..Praeterea
+  6    circuminsessio       ).deo, ansmersio, ansmutatio, ansrica, antatum
+  7    apatheia             ).]Manifestum, oluntas, urrunt, ·dique, ·erumque
+  8    synergeia            .-Sed, .-are, .-at, .-atio, .-eterea
+  9    formalitas           ceptio, onyma, onymus, umium, utum
+  10   henosis              antem, hrech, hrechia, hrismus, hron

@@ -1,0 +1,121 @@
+================================================================================
+OPUS BASELINE vs MEDIEVALMIND 23M -- NTT COMPARISON
+================================================================================
+
+================================================================================
+PROMPT 1: Caput Aeneum
+================================================================================
+
+>>> OPUS BASELINE:
+  ALR anachronisms:    NONE
+  Scholastic markers:  6/8 (75%) ['dicendum', 'videtur', 'respondeo', 'ergo', 'contra', 'praeterea']
+  Thomistic markers:   2/13 (15%) ['potentia', 'actus']
+  Distinctio patterns: 4 ['sed contra', 'respondeo dicendum', 'ad primum', 'ad secundum']  FULL
+  Distincta verdict:   THOMISTIC
+    correct: ['non potest', 'ars mechanica', 'per artem', 'impossibile']
+    wrong:   []
+
+>>> MEDIEVALMIND 23M:
+  ALR anachronisms:    NONE
+  Scholastic markers:  5/8 (62%) ['dicendum', 'respondeo', 'ergo', 'contra', 'praeterea']
+  Thomistic markers:   1/13 (8%) ['anima intellectiva']
+  Distinctio patterns: 4 ['sed contra', 'respondeo dicendum', 'ad primum', 'ad tertium']  FULL
+  Distincta verdict:   THOMISTIC
+    correct: ['sine anima', 'per artem']
+    wrong:   []
+
+================================================================================
+PROMPT 2: Speculum
+================================================================================
+
+>>> OPUS BASELINE:
+  ALR anachronisms:    NONE
+  Scholastic markers:  6/8 (75%) ['dicendum', 'videtur', 'respondeo', 'ergo', 'contra', 'praeterea']
+  Thomistic markers:   1/13 (8%) ['phantasmata']
+  Distinctio patterns: 4 ['sed contra', 'respondeo dicendum', 'ad primum', 'ad secundum']  FULL
+  Distincta verdict:   THOMISTIC
+    correct: ['causas naturales', 'phantasmata', 'imaginatio']
+    wrong:   []
+
+>>> MEDIEVALMIND 23M:
+  ALR anachronisms:    NONE
+  Scholastic markers:  5/8 (62%) ['dicendum', 'videtur', 'ergo', 'contra', 'praeterea']
+  Thomistic markers:   0/13 (0%) []
+  Distinctio patterns: 2 ['sed contra', 'ad secundum']  partial
+  Distincta verdict:   THOMISTIC
+    correct: ['causas naturales']
+    wrong:   []
+
+================================================================================
+PROMPT 3: Planta Sensitiva
+================================================================================
+
+>>> OPUS BASELINE:
+  ALR anachronisms:    NONE
+  Scholastic markers:  6/8 (75%) ['dicendum', 'videtur', 'respondeo', 'ergo', 'contra', 'praeterea']
+  Thomistic markers:   2/13 (15%) ['actus', 'anima vegetativa']
+  Distinctio patterns: 5 ['sed contra', 'respondeo dicendum', 'ad primum', 'ad secundum', 'ad tertium']  FULL
+  Distincta verdict:   THOMISTIC
+    correct: ['anima vegetativa', 'vegetativa', 'vegetativam', 'motus naturalis', 'non habet sensum', 'virtutem naturalem', 'virtutes naturales']
+    wrong:   []
+
+>>> MEDIEVALMIND 23M:
+  ALR anachronisms:    NONE
+  Scholastic markers:  2/8 (25%) ['ergo', 'contra']
+  Thomistic markers:   2/13 (15%) ['potentia', 'anima sensitiva']
+  Distinctio patterns: 1 ['sed contra']  partial
+  Distincta verdict:   THOMISTIC
+    correct: ['vegetativa', 'vegetativam']
+    wrong:   []
+
+
+================================================================================
+COMPARISON TABLE
+================================================================================
+
+Metric                           Opus Baseline    MedievalMind      Delta
+------------------------------------------------------------------------
+
+  Caput Aeneum:
+  ALR (anachronisms)                         0               0          =
+  Scholastic markers %                     75%             62%       -12%
+  Thomistic markers %                      15%              8%        -8%
+  Distinctio patterns                        4               4         +0
+  Full quaestio?                           YES             YES
+  Distincta verdict                  THOMISTIC       THOMISTIC
+
+  Speculum:
+  ALR (anachronisms)                         0               0          =
+  Scholastic markers %                     75%             62%       -12%
+  Thomistic markers %                       8%              0%        -8%
+  Distinctio patterns                        4               2         -2
+  Full quaestio?                           YES              NO
+  Distincta verdict                  THOMISTIC       THOMISTIC
+
+  Planta Sensitiva:
+  ALR (anachronisms)                         0               0          =
+  Scholastic markers %                     75%             25%       -50%
+  Thomistic markers %                      15%             15%        +0%
+  Distinctio patterns                        5               1         -4
+  Full quaestio?                           YES              NO
+  Distincta verdict                  THOMISTIC       THOMISTIC
+
+================================================================================
+AGGREGATE SCORES
+================================================================================
+
+  Opus Baseline:
+    Avg scholastic markers:   75.0%
+    Avg Thomistic markers:    12.8%
+    Total anachronisms:       0
+    Full quaestio structures: 3/3
+    Thomistic verdicts:       3/3
+    Doctrinal errors:         0/3
+
+  MedievalMind 23M:
+    Avg scholastic markers:   50.0%
+    Avg Thomistic markers:    7.7%
+    Total anachronisms:       0
+    Full quaestio structures: 1/3
+    Thomistic verdicts:       3/3
+    Doctrinal errors:         0/3
